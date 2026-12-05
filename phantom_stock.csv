@@ -1765,7 +1765,7 @@ PHBG3807-12,in_stock,53.99,Boxhandschuhe MEXICO - Orange/Silber,12 OZ,https://ph
 PHBG3807-14,in_stock,53.99,Boxhandschuhe MEXICO - Orange/Silber,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-orange-silver
 PHBG3807-16,in_stock,53.99,Boxhandschuhe MEXICO - Orange/Silber,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-orange-silver
 PHBG3803-10,in_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
-PHBG3803-12,in_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
+PHBG3803-12,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3803-14,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3803-16,in_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3799-10,in_stock,89.99,Boxhandschuhe MEXICO - Grün/Gold,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-green-gold
@@ -3284,7 +3284,7 @@ PHSHOE3100-43,in_stock,99.99,Ringerschuhe Phantom TACTIC - Neon,43,https://phant
 PHSHOE3100-44,in_stock,99.99,Ringerschuhe Phantom TACTIC - Neon,44,https://phantom-athletics.com/products/wrestling-shoes-tactic-black-neon-gr
 PHSHOE3100-45,in_stock,99.99,Ringerschuhe Phantom TACTIC - Neon,45,https://phantom-athletics.com/products/wrestling-shoes-tactic-black-neon-gr
 PHSHOE3100-46,out_of_stock,99.99,Ringerschuhe Phantom TACTIC - Neon,46,https://phantom-athletics.com/products/wrestling-shoes-tactic-black-neon-gr
-PHSHEVO3211-S,in_stock,39.99,Trainingsshirt EVO - Paris,S,https://phantom-athletics.com/products/training-shirt-evo-paris
+PHSHEVO3211-S,out_of_stock,39.99,Trainingsshirt EVO - Paris,S,https://phantom-athletics.com/products/training-shirt-evo-paris
 PHSHEVO3211-M,in_stock,39.99,Trainingsshirt EVO - Paris,M,https://phantom-athletics.com/products/training-shirt-evo-paris
 PHSHEVO3211-L,in_stock,39.99,Trainingsshirt EVO - Paris,L,https://phantom-athletics.com/products/training-shirt-evo-paris
 PHSHEVO3211-XL,in_stock,39.99,Trainingsshirt EVO - Paris,XL,https://phantom-athletics.com/products/training-shirt-evo-paris
@@ -4687,7 +4687,7 @@ PHMMAG2728-SM,in_stock,49.99,MMA Sparring Handschuhe APEX - RED,S/M,https://phan
 PHMMAG2728-LXL,out_of_stock,49.99,MMA Sparring Handschuhe APEX - RED,L/XL,https://phantom-athletics.com/products/mma-sparring-gloves-apex-red
 PHBG2729-10,in_stock,59.99,Boxhandschuhe APEX - RED,10 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-red
 PHBG2729-12,in_stock,59.99,Boxhandschuhe APEX - RED,12 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-red
-PHBG2729-14,in_stock,59.99,Boxhandschuhe APEX - RED,14 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-red
+PHBG2729-14,out_of_stock,59.99,Boxhandschuhe APEX - RED,14 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-red
 PHBG2729-16,in_stock,59.99,Boxhandschuhe APEX - RED,16 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-red
 PHSHO2725-S,in_stock,49.99,Fightshorts EVO Apex - RED,S,https://phantom-athletics.com/products/fightshorts-evo-apex-red
 PHSHO2725-M,out_of_stock,49.99,Fightshorts EVO Apex - RED,M,https://phantom-athletics.com/products/fightshorts-evo-apex-red
@@ -5166,7 +5166,7 @@ PHSHEVO2567-XXL,out_of_stock,39.99,Trainingsshirt EVO Warfare - Urban Camo,XXL,h
 PHKG2543-SM,out_of_stock,49.99,Knieschützer RIOT Pro,S/M,https://phantom-athletics.com/products/kneeguards-riot-pro
 PHKG2543-LXL,out_of_stock,49.99,Knieschützer RIOT Pro,L/XL,https://phantom-athletics.com/products/kneeguards-riot-pro
 PHSG2532-SM,out_of_stock,89.99,Schienbeinschutz RIOT Pro,S/M,https://phantom-athletics.com/products/shinguards-riot-pro
-PHSG2532-LXL,in_stock,89.99,Schienbeinschutz RIOT Pro,L/XL,https://phantom-athletics.com/products/shinguards-riot-pro
+PHSG2532-LXL,out_of_stock,89.99,Schienbeinschutz RIOT Pro,L/XL,https://phantom-athletics.com/products/shinguards-riot-pro
 PHBG2540-10,in_stock,79.99,Boxhandschuhe RIOT Pro,10 OZ,https://phantom-athletics.com/products/boxing-gloves-riot-pro
 PHBG2540-12,in_stock,79.99,Boxhandschuhe RIOT Pro,12 OZ,https://phantom-athletics.com/products/boxing-gloves-riot-pro
 PHBG2540-14,in_stock,79.99,Boxhandschuhe RIOT Pro,14 OZ,https://phantom-athletics.com/products/boxing-gloves-riot-pro
@@ -6008,7 +6008,7 @@ PHBG1652-14,in_stock,59.99,Boxhandschuhe MT-Pro,14 OZ,https://phantom-athletics.
 PHBG1652-16,in_stock,59.99,Boxhandschuhe MT-Pro,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mt-pro
 PHBG1651-10,in_stock,79.99,Boxhandschuhe Elite ATF - Schwarz,10 OZ,https://phantom-athletics.com/products/boxing-gloves-elite-atf
 PHBG1651-12,in_stock,79.99,Boxhandschuhe Elite ATF - Schwarz,12 OZ,https://phantom-athletics.com/products/boxing-gloves-elite-atf
-PHBG1651-14,in_stock,79.99,Boxhandschuhe Elite ATF - Schwarz,14 OZ,https://phantom-athletics.com/products/boxing-gloves-elite-atf
+PHBG1651-14,out_of_stock,79.99,Boxhandschuhe Elite ATF - Schwarz,14 OZ,https://phantom-athletics.com/products/boxing-gloves-elite-atf
 PHBG1651-16,out_of_stock,79.99,Boxhandschuhe Elite ATF - Schwarz,16 OZ,https://phantom-athletics.com/products/boxing-gloves-elite-atf
 PHBG1646-10,in_stock,59.99,Boxhandschuhe Ultra,10 OZ,https://phantom-athletics.com/products/boxing-gloves-ultra-training
 PHBG1646-12,out_of_stock,59.99,Boxhandschuhe Ultra,12 OZ,https://phantom-athletics.com/products/boxing-gloves-ultra-training
