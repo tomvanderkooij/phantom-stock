@@ -80,7 +80,7 @@ PHSHO4366-M,in_stock,59.99,Fightshorts FUSION-R - RETRO - Sand,M,https://phantom
 PHSHO4366-L,in_stock,59.99,Fightshorts FUSION-R - RETRO - Sand,L,https://phantom-athletics.com/products/fightshorts-fusion-r-retro-sand
 PHSHO4366-XL,in_stock,59.99,Fightshorts FUSION-R - RETRO - Sand,XL,https://phantom-athletics.com/products/fightshorts-fusion-r-retro-sand
 PHSHO4366-XXL,in_stock,59.99,Fightshorts FUSION-R - RETRO - Sand,XXL,https://phantom-athletics.com/products/fightshorts-fusion-r-retro-sand
-ASSHOEA068_400-435,in_stock,64.99,Ringerschuhe ASICS Matflex 8 - Midnight Blau / Weiß,43 1/2,https://phantom-athletics.com/products/wrestling-shoes-asics-matflex-8-midnight-blue-white
+ASSHOEA068_400-435,out_of_stock,64.99,Ringerschuhe ASICS Matflex 8 - Midnight Blau / Weiß,43 1/2,https://phantom-athletics.com/products/wrestling-shoes-asics-matflex-8-midnight-blue-white
 ASSHOEA068_400-44,in_stock,64.99,Ringerschuhe ASICS Matflex 8 - Midnight Blau / Weiß,44,https://phantom-athletics.com/products/wrestling-shoes-asics-matflex-8-midnight-blue-white
 ASSHOEA068_400-45,out_of_stock,64.99,Ringerschuhe ASICS Matflex 8 - Midnight Blau / Weiß,45,https://phantom-athletics.com/products/wrestling-shoes-asics-matflex-8-midnight-blue-white
 ASSHOEA068_400-46,in_stock,64.99,Ringerschuhe ASICS Matflex 8 - Midnight Blau / Weiß,46,https://phantom-athletics.com/products/wrestling-shoes-asics-matflex-8-midnight-blue-white
@@ -401,7 +401,7 @@ NISHOE9555-001-7,out_of_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,40,h
 NISHOE9555-001-75,out_of_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,40 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-8,out_of_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,41,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-85,out_of_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,42,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
-NISHOE9555-001-9,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,42 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
+NISHOE9555-001-9,out_of_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,42 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-95,out_of_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,43,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-10,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,44,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-105,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,44 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
@@ -565,11 +565,6 @@ PHBG4109-10,in_stock,59.99,Boxhandschuhe APEX - Rosa,10 OZ,https://phantom-athle
 PHBG4109-12,in_stock,59.99,Boxhandschuhe APEX - Rosa,12 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-pink
 PHBG4109-14,out_of_stock,59.99,Boxhandschuhe APEX - Rosa,14 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-pink
 PHBG4109-16,in_stock,59.99,Boxhandschuhe APEX - Rosa,16 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-pink
-PHSH4123-S,out_of_stock,32.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Weiß,S,https://phantom-athletics.com/products/oversize-shirt-sparring-club-white
-PHSH4123-M,in_stock,32.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Weiß,M,https://phantom-athletics.com/products/oversize-shirt-sparring-club-white
-PHSH4123-L,in_stock,32.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Weiß,L,https://phantom-athletics.com/products/oversize-shirt-sparring-club-white
-PHSH4123-XL,in_stock,32.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Weiß,XL,https://phantom-athletics.com/products/oversize-shirt-sparring-club-white
-PHSH4123-XXL,out_of_stock,32.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Weiß,XXL,https://phantom-athletics.com/products/oversize-shirt-sparring-club-white
 PHSH4121-S,out_of_stock,32.99,Oversize Heavy T-Shirt FIGHTING CLUB - Weiß,S,https://phantom-athletics.com/products/oversize-shirt-fighting-club-white
 PHSH4121-M,in_stock,32.99,Oversize Heavy T-Shirt FIGHTING CLUB - Weiß,M,https://phantom-athletics.com/products/oversize-shirt-fighting-club-white
 PHSH4121-L,in_stock,32.99,Oversize Heavy T-Shirt FIGHTING CLUB - Weiß,L,https://phantom-athletics.com/products/oversize-shirt-fighting-club-white
@@ -585,11 +580,6 @@ PHSH4117-M,in_stock,32.99,T-Shirt Sak Yant - Weiß,M,https://phantom-athletics.c
 PHSH4117-L,in_stock,32.99,T-Shirt Sak Yant - Weiß,L,https://phantom-athletics.com/products/t-shirt-sak-yant-white
 PHSH4117-XL,in_stock,32.99,T-Shirt Sak Yant - Weiß,XL,https://phantom-athletics.com/products/t-shirt-sak-yant-white
 PHSH4117-XXL,in_stock,32.99,T-Shirt Sak Yant - Weiß,XXL,https://phantom-athletics.com/products/t-shirt-sak-yant-white
-PHSH4124-S,out_of_stock,19.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Navy,S,https://phantom-athletics.com/products/oversize-shirt-sparring-club-navy
-PHSH4124-M,in_stock,19.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Navy,M,https://phantom-athletics.com/products/oversize-shirt-sparring-club-navy
-PHSH4124-L,in_stock,19.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Navy,L,https://phantom-athletics.com/products/oversize-shirt-sparring-club-navy
-PHSH4124-XL,in_stock,19.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Navy,XL,https://phantom-athletics.com/products/oversize-shirt-sparring-club-navy
-PHSH4124-XXL,in_stock,19.99,Oversize Heavy T-Shirt PHANTOM SPARRING CLUB - Navy,XXL,https://phantom-athletics.com/products/oversize-shirt-sparring-club-navy
 PHSH4120-S,in_stock,19.99,T-Shirt WRESTLING CLUB,S,https://phantom-athletics.com/products/t-shirt-wrestling-club
 PHSH4120-M,in_stock,19.99,T-Shirt WRESTLING CLUB,M,https://phantom-athletics.com/products/t-shirt-wrestling-club
 PHSH4120-L,in_stock,19.99,T-Shirt WRESTLING CLUB,L,https://phantom-athletics.com/products/t-shirt-wrestling-club
@@ -796,7 +786,7 @@ ADSHOE1401-1,out_of_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Schwarz/
 ADSHOE1401-2,out_of_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Schwarz/Weiß,34,https://phantom-athletics.com/products/wrestling-shoes-kids-adidas-havoc-plus-black-white
 ADSHOE1401-25,out_of_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Schwarz/Weiß,35,https://phantom-athletics.com/products/wrestling-shoes-kids-adidas-havoc-plus-black-white
 ADSHOE1401-35,out_of_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Schwarz/Weiß,36,https://phantom-athletics.com/products/wrestling-shoes-kids-adidas-havoc-plus-black-white
-ADSHOE1401-4,in_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Schwarz/Weiß,36 1/2,https://phantom-athletics.com/products/wrestling-shoes-kids-adidas-havoc-plus-black-white
+ADSHOE1401-4,out_of_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Schwarz/Weiß,36 1/2,https://phantom-athletics.com/products/wrestling-shoes-kids-adidas-havoc-plus-black-white
 ADSHOE1401-45,in_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Schwarz/Weiß,37 1/3,https://phantom-athletics.com/products/wrestling-shoes-kids-adidas-havoc-plus-black-white
 ADSHOE9752-29,out_of_stock,79.99,Kinder Ringerschuhe Adidas Havoc Plus - Weiß/Schwarz,29,https://phantom-athletics.com/products/wrestling-shoes-adidas-kids-havoc-plus-white-black
 ADSHOE9752-11.5K,in_stock,49.99,Kinder Ringerschuhe Adidas Havoc Plus - Weiß/Schwarz,30,https://phantom-athletics.com/products/wrestling-shoes-adidas-kids-havoc-plus-white-black
@@ -1261,7 +1251,7 @@ ADSHOE4689-11,out_of_stock,219.99,Boxschuhe ADIDAS Speedex Ultra - Schwarz/Carbo
 ADSHOE8533-75,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,41 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
 ADSHOE8533-8,in_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,42,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
 ADSHOE8533-85,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,42 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
-ADSHOE8533-9,in_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
+ADSHOE8533-9,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
 ADSHOE8533-95,in_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,44,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
 ADSHOE8533-10,in_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,44 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
 ADSHOE8533-105,in_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-wide
@@ -1269,7 +1259,7 @@ ADSHOE8533-11,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog Wide,46,https://phant
 ADSHOE4684-75,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,41 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
 ADSHOE4684-8,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,42,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
 ADSHOE4684-85,in_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,42 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
-ADSHOE4684-9,in_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
+ADSHOE4684-9,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
 ADSHOE4684-95,in_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,44,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
 ADSHOE4684-10,in_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,44 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
 ADSHOE4684-105,out_of_stock,109.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-4684
@@ -1309,7 +1299,7 @@ PHSH3863-S,out_of_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß
 PHSH3863-M,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,M,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
 PHSH3863-L,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,L,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
 PHSH3863-XL,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,XL,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
-PHSH3863-XXL,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,XXL,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
+PHSH3863-XXL,out_of_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,XXL,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
 PHSHO3898-S,in_stock,54.99,Fightshorts FUSION-R GHOST,S,https://phantom-athletics.com/products/fightshorts-fusion-r-ghost
 PHSHO3898-M,in_stock,54.99,Fightshorts FUSION-R GHOST,M,https://phantom-athletics.com/products/fightshorts-fusion-r-ghost
 PHSHO3898-L,in_stock,54.99,Fightshorts FUSION-R GHOST,L,https://phantom-athletics.com/products/fightshorts-fusion-r-ghost
@@ -1584,7 +1574,7 @@ PHSHO3770-M,in_stock,59.99,Fightshorts FUSION-R - Team Turkey - Schwarz,M,https:
 PHSHO3770-L,in_stock,59.99,Fightshorts FUSION-R - Team Turkey - Schwarz,L,https://phantom-athletics.com/products/fightshorts-fusion-r-team-turkey-black
 PHSHO3770-XL,in_stock,59.99,Fightshorts FUSION-R - Team Turkey - Schwarz,XL,https://phantom-athletics.com/products/fightshorts-fusion-r-team-turkey-black
 PHSHO3770-XXL,in_stock,59.99,Fightshorts FUSION-R - Team Turkey - Schwarz,XXL,https://phantom-athletics.com/products/fightshorts-fusion-r-team-turkey-black
-PHRG3769-S,in_stock,39.99,Rashguard Team Turkey - Schwarz,S,https://phantom-athletics.com/products/rashguard-team-turkey-black
+PHRG3769-S,out_of_stock,39.99,Rashguard Team Turkey - Schwarz,S,https://phantom-athletics.com/products/rashguard-team-turkey-black
 PHRG3769-M,in_stock,39.99,Rashguard Team Turkey - Schwarz,M,https://phantom-athletics.com/products/rashguard-team-turkey-black
 PHRG3769-L,in_stock,39.99,Rashguard Team Turkey - Schwarz,L,https://phantom-athletics.com/products/rashguard-team-turkey-black
 PHRG3769-XL,in_stock,39.99,Rashguard Team Turkey - Schwarz,XL,https://phantom-athletics.com/products/rashguard-team-turkey-black
@@ -1678,7 +1668,7 @@ PHSHEVO+3753-XXL,in_stock,39.99,Trainingsshirt EVO+ Team Bosnia,XXL,https://phan
 PHHO3752-S,out_of_stock,69.99,Trainingsjacke DMC - Team Russia,S,https://phantom-athletics.com/products/track-jacket-dmc-team-russia
 PHHO3752-M,in_stock,69.99,Trainingsjacke DMC - Team Russia,M,https://phantom-athletics.com/products/track-jacket-dmc-team-russia
 PHHO3752-L,in_stock,69.99,Trainingsjacke DMC - Team Russia,L,https://phantom-athletics.com/products/track-jacket-dmc-team-russia
-PHHO3752-XL,in_stock,69.99,Trainingsjacke DMC - Team Russia,XL,https://phantom-athletics.com/products/track-jacket-dmc-team-russia
+PHHO3752-XL,out_of_stock,69.99,Trainingsjacke DMC - Team Russia,XL,https://phantom-athletics.com/products/track-jacket-dmc-team-russia
 PHHO3752-XXL,in_stock,69.99,Trainingsjacke DMC - Team Russia,XXL,https://phantom-athletics.com/products/track-jacket-dmc-team-russia
 PHHO3752-XXXL,in_stock,69.99,Trainingsjacke DMC - Team Russia,3XL,https://phantom-athletics.com/products/track-jacket-dmc-team-russia
 PHSHO3751-S,in_stock,59.99,Fightshorts FUSION-R - Team Russia,S,https://phantom-athletics.com/products/fightshorts-fusion-r-team-russia
@@ -1692,7 +1682,7 @@ PHRG3750-L,in_stock,59.99,Rashguard Team Russia,L,https://phantom-athletics.com/
 PHRG3750-XL,in_stock,59.99,Rashguard Team Russia,XL,https://phantom-athletics.com/products/rashguard-team-russia
 PHRG3750-XXL,in_stock,59.99,Rashguard Team Russia,XXL,https://phantom-athletics.com/products/rashguard-team-russia
 PHSHEVO+3749-S,out_of_stock,39.99,Trainingsshirt EVO+ Team Russia,S,https://phantom-athletics.com/products/training-shirt-evo-team-russia
-PHSHEVO+3749-M,in_stock,39.99,Trainingsshirt EVO+ Team Russia,M,https://phantom-athletics.com/products/training-shirt-evo-team-russia
+PHSHEVO+3749-M,out_of_stock,39.99,Trainingsshirt EVO+ Team Russia,M,https://phantom-athletics.com/products/training-shirt-evo-team-russia
 PHSHEVO+3749-L,in_stock,39.99,Trainingsshirt EVO+ Team Russia,L,https://phantom-athletics.com/products/training-shirt-evo-team-russia
 PHSHEVO+3749-XL,in_stock,39.99,Trainingsshirt EVO+ Team Russia,XL,https://phantom-athletics.com/products/training-shirt-evo-team-russia
 PHSHEVO+3749-XXL,in_stock,39.99,Trainingsshirt EVO+ Team Russia,XXL,https://phantom-athletics.com/products/training-shirt-evo-team-russia
@@ -1802,7 +1792,7 @@ PHSG3806-LXL,out_of_stock,89.99,Schienbeinschutz MEXICO - Hellblau/Silber,L/XL,h
 PHSG3802-SM,in_stock,89.99,Schienbeinschutz MEXICO - Grün/Gold,S/M,https://phantom-athletics.com/products/shinpads-mexico-green-gold
 PHSG3802-LXL,in_stock,89.99,Schienbeinschutz MEXICO - Grün/Gold,L/XL,https://phantom-athletics.com/products/shinpads-mexico-green-gold
 PHSG3798-SM,out_of_stock,62.99,Schienbeinschutz MEXICO - Silber/Rot,S/M,https://phantom-athletics.com/products/shinpads-mexico-silver-red
-PHSG3798-LXL,in_stock,62.99,Schienbeinschutz MEXICO - Silber/Rot,L/XL,https://phantom-athletics.com/products/shinpads-mexico-silver-red
+PHSG3798-LXL,out_of_stock,62.99,Schienbeinschutz MEXICO - Silber/Rot,L/XL,https://phantom-athletics.com/products/shinpads-mexico-silver-red
 PHSG3794-SM,out_of_stock,89.99,Schienbeinschutz MEXICO - Rot/Weiß,S/M,https://phantom-athletics.com/products/shinpads-mexico-red-white
 PHSG3794-LXL,in_stock,89.99,Schienbeinschutz MEXICO - Rot/Weiß,L/XL,https://phantom-athletics.com/products/shinpads-mexico-red-white
 PHSG3790-SM,out_of_stock,89.99,Schienbeinschutz MEXICO - Silber/Grün/Rot,S/M,https://phantom-athletics.com/products/shinpads-mexico-silver-green-red
@@ -1913,7 +1903,7 @@ PHSHO3693-M,in_stock,59.99,Fightshorts FUSION 2in1 Apex - Schwarz/Grau,M,https:/
 PHSHO3693-L,in_stock,59.99,Fightshorts FUSION 2in1 Apex - Schwarz/Grau,L,https://phantom-athletics.com/products/fightshorts-fusion-2in1-apex-black-gray
 PHSHO3693-XL,in_stock,59.99,Fightshorts FUSION 2in1 Apex - Schwarz/Grau,XL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-apex-black-gray
 PHSHO3693-XXL,in_stock,59.99,Fightshorts FUSION 2in1 Apex - Schwarz/Grau,XXL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-apex-black-gray
-PHSHO3692-S,in_stock,29.99,Fightshorts FUSION Apex - Schwarz/Grau,S,https://phantom-athletics.com/products/fightshorts-fusion-apex-black-gray
+PHSHO3692-S,out_of_stock,29.99,Fightshorts FUSION Apex - Schwarz/Grau,S,https://phantom-athletics.com/products/fightshorts-fusion-apex-black-gray
 PHSHO3692-M,in_stock,29.99,Fightshorts FUSION Apex - Schwarz/Grau,M,https://phantom-athletics.com/products/fightshorts-fusion-apex-black-gray
 PHSHO3692-L,in_stock,29.99,Fightshorts FUSION Apex - Schwarz/Grau,L,https://phantom-athletics.com/products/fightshorts-fusion-apex-black-gray
 PHSHO3692-XL,in_stock,29.99,Fightshorts FUSION Apex - Schwarz/Grau,XL,https://phantom-athletics.com/products/fightshorts-fusion-apex-black-gray
@@ -2119,11 +2109,6 @@ PHSHEVO+3654-L,in_stock,39.99,Trainingsshirt EVO+ Chainsaw,L,https://phantom-ath
 PHSHEVO+3654-XL,in_stock,39.99,Trainingsshirt EVO+ Chainsaw,XL,https://phantom-athletics.com/products/training-shirt-evo-chainsaw
 PHSHEVO+3654-XXL,in_stock,39.99,Trainingsshirt EVO+ Chainsaw,XXL,https://phantom-athletics.com/products/training-shirt-evo-chainsaw
 PHSHEVO+3654-XXXL,in_stock,39.99,Trainingsshirt EVO+ Chainsaw,3XL,https://phantom-athletics.com/products/training-shirt-evo-chainsaw
-PHSH3609-S,in_stock,22.99,Oversize Shirt PHANTOM SPARRING CLUB,S,https://phantom-athletics.com/products/oversize-shirt-sparring-club
-PHSH3609-M,in_stock,22.99,Oversize Shirt PHANTOM SPARRING CLUB,M,https://phantom-athletics.com/products/oversize-shirt-sparring-club
-PHSH3609-L,in_stock,22.99,Oversize Shirt PHANTOM SPARRING CLUB,L,https://phantom-athletics.com/products/oversize-shirt-sparring-club
-PHSH3609-XL,in_stock,22.99,Oversize Shirt PHANTOM SPARRING CLUB,XL,https://phantom-athletics.com/products/oversize-shirt-sparring-club
-PHSH3609-XXL,out_of_stock,22.99,Oversize Shirt PHANTOM SPARRING CLUB,XXL,https://phantom-athletics.com/products/oversize-shirt-sparring-club
 PHSH3643-S,in_stock,32.99,Oversize Shirt Team RAKIC,S,https://phantom-athletics.com/products/oversize-shirt-team-rakic
 PHSH3643-M,in_stock,32.99,Oversize Shirt Team RAKIC,M,https://phantom-athletics.com/products/oversize-shirt-team-rakic
 PHSH3643-L,in_stock,32.99,Oversize Shirt Team RAKIC,L,https://phantom-athletics.com/products/oversize-shirt-team-rakic
@@ -2229,7 +2214,7 @@ PHCAP00955-SY,out_of_stock,29.99,Cap Team 5 - Schwarz,Kinder,https://phantom-ath
 PHBEA3587,in_stock,16.99,Beanie Germany NBD,Default Title,https://phantom-athletics.com/products/beanie-germany-nbd
 PHBEA2281,in_stock,16.99,Beanie Sonic - Schwarz,Default Title,https://phantom-athletics.com/products/beanie-sonic-1
 PHBEA2308,in_stock,24.99,Beanie Germany,Default Title,https://phantom-athletics.com/products/beanie-germany
-PHBEA2284,in_stock,20.99,Beanie Team - Grau,Default Title,https://phantom-athletics.com/products/beanie-team-gray
+PHBEA2284,out_of_stock,20.99,Beanie Team - Grau,Default Title,https://phantom-athletics.com/products/beanie-team-gray
 PHBEA00944,in_stock,24.99,Beanie Camo,Default Title,https://phantom-athletics.com/products/beanie-camo
 PHBEA1812,in_stock,16.99,Beanie Team - Army,Default Title,https://phantom-athletics.com/products/beanie-sonic
 PHBEA00943,out_of_stock,24.99,Beanie Team - Schwarz,Default Title,https://phantom-athletics.com/products/beanie-team-black
@@ -2852,7 +2837,7 @@ PHSHO3393-M,in_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Blau,M,https://pha
 PHSHO3393-L,in_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Blau,L,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-blue
 PHSHO3393-XL,in_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Blau,XL,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-blue
 PHSHO3393-XXL,in_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Blau,XXL,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-blue
-PHSHO3394-S,in_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Lila,S,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-purple
+PHSHO3394-S,out_of_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Lila,S,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-purple
 PHSHO3394-M,out_of_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Lila,M,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-purple
 PHSHO3394-L,in_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Lila,L,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-purple
 PHSHO3394-XL,in_stock,59.99,Fightshorts FUSION-R 2in1 RANKED - Lila,XL,https://phantom-athletics.com/products/fightshorts-fusion-r-ranked-purple
@@ -3720,7 +3705,7 @@ PHSHEVO3037-S,in_stock,19.99,Trainingsshirt EVO Slasher,S,https://phantom-athlet
 PHSHEVO3037-M,in_stock,19.99,Trainingsshirt EVO Slasher,M,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3037-L,in_stock,19.99,Trainingsshirt EVO Slasher,L,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3037-XL,in_stock,19.99,Trainingsshirt EVO Slasher,XL,https://phantom-athletics.com/products/training-shirt-evo-slasher
-PHSHEVO3037-XXL,in_stock,19.99,Trainingsshirt EVO Slasher,XXL,https://phantom-athletics.com/products/training-shirt-evo-slasher
+PHSHEVO3037-XXL,out_of_stock,19.99,Trainingsshirt EVO Slasher,XXL,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3035-S,in_stock,39.99,Trainingsshirt EVO Werewolf,S,https://phantom-athletics.com/products/training-shirt-evo-werewolf
 PHSHEVO3035-M,in_stock,39.99,Trainingsshirt EVO Werewolf,M,https://phantom-athletics.com/products/training-shirt-evo-werewolf
 PHSHEVO3035-L,in_stock,39.99,Trainingsshirt EVO Werewolf,L,https://phantom-athletics.com/products/training-shirt-evo-werewolf
@@ -3886,7 +3871,7 @@ NISHOE316403-100-12,out_of_stock,84.99,Ringerschuhe NIKE Freek - Weiß/Gold,46,h
 ADSHOE6116-75,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,41 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
 ADSHOE6116-8,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,42,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
 ADSHOE6116-85,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,42 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
-ADSHOE6116-9,in_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
+ADSHOE6116-9,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
 ADSHOE6116-95,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,44,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
 ADSHOE6116-10,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,44 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
 ADSHOE6116-105,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz/Gold,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black-gold
@@ -4217,7 +4202,7 @@ PHBBAG2821-80,out_of_stock,169.99,Boxsack MUAY THAI mit Füllung (80/180 cm),80c
 PHBBAG2821-180,out_of_stock,169.99,Boxsack MUAY THAI mit Füllung (80/180 cm),180cm,https://phantom-athletics.com/products/heavy-bag-muay-thai-filled
 PHMMAG2301-SM,in_stock,49.99,MMA Sparring Handschuhe APEX - Neon,S/M,https://phantom-athletics.com/products/mma-neon-apex-sparring-neon
 PHMMAG2301-LXL,in_stock,49.99,MMA Sparring Handschuhe APEX - Neon,L/XL,https://phantom-athletics.com/products/mma-neon-apex-sparring-neon
-PHHO2943-S,in_stock,49.99,Trainingsjacke DMC - Team Germany,S,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
+PHHO2943-S,out_of_stock,49.99,Trainingsjacke DMC - Team Germany,S,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
 PHHO2943-M,in_stock,49.99,Trainingsjacke DMC - Team Germany,M,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
 PHHO2943-L,in_stock,49.99,Trainingsjacke DMC - Team Germany,L,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
 PHHO2943-XL,in_stock,49.99,Trainingsjacke DMC - Team Germany,XL,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
@@ -4425,7 +4410,7 @@ PHSHEVO2861-M,in_stock,39.99,Trainingsshirt EVO Camo Tiger,M,https://phantom-ath
 PHSHEVO2861-L,in_stock,39.99,Trainingsshirt EVO Camo Tiger,L,https://phantom-athletics.com/products/training-shirt-evo-camo-tiger
 PHSHEVO2861-XL,in_stock,39.99,Trainingsshirt EVO Camo Tiger,XL,https://phantom-athletics.com/products/training-shirt-evo-camo-tiger
 PHSHEVO2861-XXL,in_stock,39.99,Trainingsshirt EVO Camo Tiger,XXL,https://phantom-athletics.com/products/training-shirt-evo-camo-tiger
-PHRG2862-S,in_stock,49.99,Rashguard EVO Camo Tiger,S,https://phantom-athletics.com/products/rashguard-evo-camo-tiger
+PHRG2862-S,out_of_stock,49.99,Rashguard EVO Camo Tiger,S,https://phantom-athletics.com/products/rashguard-evo-camo-tiger
 PHRG2862-M,in_stock,49.99,Rashguard EVO Camo Tiger,M,https://phantom-athletics.com/products/rashguard-evo-camo-tiger
 PHRG2862-L,in_stock,49.99,Rashguard EVO Camo Tiger,L,https://phantom-athletics.com/products/rashguard-evo-camo-tiger
 PHRG2862-XL,in_stock,49.99,Rashguard EVO Camo Tiger,XL,https://phantom-athletics.com/products/rashguard-evo-camo-tiger
@@ -4629,7 +4614,7 @@ PHSHO2746-S,in_stock,49.99,Fightshorts EVO БОРЗ,S,https://phantom-athletics.
 PHSHO2746-M,in_stock,49.99,Fightshorts EVO БОРЗ,M,https://phantom-athletics.com/products/fightshorts-evo-борз
 PHSHO2746-L,in_stock,49.99,Fightshorts EVO БОРЗ,L,https://phantom-athletics.com/products/fightshorts-evo-борз
 PHSHO2746-XL,in_stock,49.99,Fightshorts EVO БОРЗ,XL,https://phantom-athletics.com/products/fightshorts-evo-борз
-PHSHO2746-XXL,in_stock,49.99,Fightshorts EVO БОРЗ,XXL,https://phantom-athletics.com/products/fightshorts-evo-борз
+PHSHO2746-XXL,out_of_stock,49.99,Fightshorts EVO БОРЗ,XXL,https://phantom-athletics.com/products/fightshorts-evo-борз
 PHSHEVO2745-S,out_of_stock,39.99,Trainingsshirt EVO БОРЗ,S,https://phantom-athletics.com/products/trainingshirt-evo-борз
 PHSHEVO2745-M,in_stock,39.99,Trainingsshirt EVO БОРЗ,M,https://phantom-athletics.com/products/trainingshirt-evo-борз
 PHSHEVO2745-L,in_stock,39.99,Trainingsshirt EVO БОРЗ,L,https://phantom-athletics.com/products/trainingshirt-evo-борз
@@ -5355,7 +5340,7 @@ PHRG00585-GCXXL,in_stock,49.99,Rashguard Warfare - Army Camo,XXL,https://phantom
 PHMASK1012-S,in_stock,119.99,Phantom Trainingsmaske - Carbon Edition,S,https://phantom-athletics.com/products/phantom-trainingsmaske-carbon-edition
 PHMASK1012-M,in_stock,119.99,Phantom Trainingsmaske - Carbon Edition,M,https://phantom-athletics.com/products/phantom-trainingsmaske-carbon-edition
 PHMASK1012-L,out_of_stock,119.99,Phantom Trainingsmaske - Carbon Edition,L,https://phantom-athletics.com/products/phantom-trainingsmaske-carbon-edition
-PHBBAGHPERF-SW80,in_stock,129.99,Boxsack HIGH PERFORMANCE mit Füllung (80/120/150/180 cm),80cm,https://phantom-athletics.com/products/boxing-bag-high-performance
+PHBBAGHPERF-SW80,out_of_stock,129.99,Boxsack HIGH PERFORMANCE mit Füllung (80/120/150/180 cm),80cm,https://phantom-athletics.com/products/boxing-bag-high-performance
 PHBBAGHPERF-SW120,out_of_stock,159.99,Boxsack HIGH PERFORMANCE mit Füllung (80/120/150/180 cm),120cm,https://phantom-athletics.com/products/boxing-bag-high-performance
 PHBBAGHPERF-SW150,out_of_stock,179.99,Boxsack HIGH PERFORMANCE mit Füllung (80/120/150/180 cm),150cm,https://phantom-athletics.com/products/boxing-bag-high-performance
 PHBBAGHPERF-SW180,in_stock,199.99,Boxsack HIGH PERFORMANCE mit Füllung (80/120/150/180 cm),180cm,https://phantom-athletics.com/products/boxing-bag-high-performance
@@ -5795,7 +5780,7 @@ PHSHEVOPT00737-M,in_stock,19.99,Trainingsshirt EVO Germany Classic,M,https://pha
 PHSHEVOPT00737-L,in_stock,19.99,Trainingsshirt EVO Germany Classic,L,https://phantom-athletics.com/products/training-shirt-evo-germany-white
 PHSHEVOPT00737-XL,in_stock,19.99,Trainingsshirt EVO Germany Classic,XL,https://phantom-athletics.com/products/training-shirt-evo-germany-white
 PHSHEVOPT00737-XXL,in_stock,19.99,Trainingsshirt EVO Germany Classic,XXL,https://phantom-athletics.com/products/training-shirt-evo-germany-white
-PHSHEVOPT568-SS,in_stock,19.99,Trainingsshirt EVO Germany - Schwarz,S,https://phantom-athletics.com/products/training-shirt-evo-germany
+PHSHEVOPT568-SS,out_of_stock,19.99,Trainingsshirt EVO Germany - Schwarz,S,https://phantom-athletics.com/products/training-shirt-evo-germany
 PHSHEVOPT568-SM,in_stock,19.99,Trainingsshirt EVO Germany - Schwarz,M,https://phantom-athletics.com/products/training-shirt-evo-germany
 PHSHEVOPT568-SL,in_stock,19.99,Trainingsshirt EVO Germany - Schwarz,L,https://phantom-athletics.com/products/training-shirt-evo-germany
 PHSHEVOPT568-SXL,in_stock,19.99,Trainingsshirt EVO Germany - Schwarz,XL,https://phantom-athletics.com/products/training-shirt-evo-germany
@@ -5901,7 +5886,7 @@ SDMG5100Y-SMO,out_of_stock,9.99,Zahnschutz Pro,Kinder,https://phantom-athletics.
 SDMG4000,in_stock,12.99,Zahnschutz V 1.5,Default Title,https://phantom-athletics.com/products/mouthguard-v-1-5
 SDGG329-S,in_stock,29.99,Tiefschutz Ultra Pro,S,https://phantom-athletics.com/products/shock-doctor-supporter-ultra
 SDGG329-M,in_stock,29.99,Tiefschutz Ultra Pro,M,https://phantom-athletics.com/products/shock-doctor-supporter-ultra
-SDGG329-L,in_stock,29.99,Tiefschutz Ultra Pro,L,https://phantom-athletics.com/products/shock-doctor-supporter-ultra
+SDGG329-L,out_of_stock,29.99,Tiefschutz Ultra Pro,L,https://phantom-athletics.com/products/shock-doctor-supporter-ultra
 SDGG329-XL,in_stock,29.99,Tiefschutz Ultra Pro,XL,https://phantom-athletics.com/products/shock-doctor-supporter-ultra
 SDGG329-XXL,in_stock,29.99,Tiefschutz Ultra Pro,XXL,https://phantom-athletics.com/products/shock-doctor-supporter-ultra
 SDMG4100,in_stock,19.99,Zahnschutz  Braces für Zahnspange,Oberkiefer,https://phantom-athletics.com/products/mouthguard-double-braces
