@@ -487,7 +487,7 @@ NISHOE9555-001-9,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,42 1/2,h
 NISHOE9555-001-95,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,43,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-10,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,44,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-105,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,44 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
-NISHOE9555-001-11,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,45,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
+NISHOE9555-001-11,out_of_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,45,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-115,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,45 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9555-001-12,in_stock,79.99,Ringerschuhe NIKE Footsweep 2 - Schwarz,46,https://phantom-athletics.com/products/wrestling-shoes-nike-footsweep-2-black
 NISHOE9674-400-9,in_stock,78.99,Ringerschuhe NIKE Inflict 4 - Navy Blau/Violett/Olivgrün,42 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-inflict-4-navy-blue-violet-olive
@@ -829,7 +829,7 @@ PHSH4003-M,in_stock,32.99,T-Shirt Warrior,M,https://phantom-athletics.com/produc
 PHSH4003-L,in_stock,32.99,T-Shirt Warrior,L,https://phantom-athletics.com/products/t-shirt-warrior
 PHSH4003-XL,in_stock,32.99,T-Shirt Warrior,XL,https://phantom-athletics.com/products/t-shirt-warrior
 PHSH4003-XXL,in_stock,32.99,T-Shirt Warrior,XXL,https://phantom-athletics.com/products/t-shirt-warrior
-PHSH3999-S,in_stock,15.99,T-Shirt Core,S,https://phantom-athletics.com/products/t-shirt-core
+PHSH3999-S,out_of_stock,15.99,T-Shirt Core,S,https://phantom-athletics.com/products/t-shirt-core
 PHSH3999-M,in_stock,15.99,T-Shirt Core,M,https://phantom-athletics.com/products/t-shirt-core
 PHSH3999-L,in_stock,15.99,T-Shirt Core,L,https://phantom-athletics.com/products/t-shirt-core
 PHSH3999-XL,in_stock,15.99,T-Shirt Core,XL,https://phantom-athletics.com/products/t-shirt-core
@@ -1211,7 +1211,7 @@ PHMMAG3957-SM,in_stock,49.99,MMA Sparring Handschuhe APEX - Whiteout,S/M,https:/
 PHMMAG3957-LXL,in_stock,49.99,MMA Sparring Handschuhe APEX - Whiteout,L/XL,https://phantom-athletics.com/products/mma-sparring-gloves-apex-whiteout
 PHBG3958-10,out_of_stock,59.99,Boxhandschuhe APEX - Whiteout,10 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-whiteout
 PHBG3958-12,out_of_stock,59.99,Boxhandschuhe APEX - Whiteout,12 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-whiteout
-PHBG3958-14,out_of_stock,59.99,Boxhandschuhe APEX - Whiteout,14 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-whiteout
+PHBG3958-14,in_stock,59.99,Boxhandschuhe APEX - Whiteout,14 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-whiteout
 PHBG3958-16,out_of_stock,59.99,Boxhandschuhe APEX - Whiteout,16 OZ,https://phantom-athletics.com/products/boxing-gloves-apex-whiteout
 PHPAD3960,out_of_stock,99.99,Schlagpolster APEX,Default Title,https://phantom-athletics.com/products/kickpad-apex
 PHHO3855-S,out_of_stock,69.99,Hoodie Team - Grau,S,https://phantom-athletics.com/products/hoodie-team-gray
@@ -1361,7 +1361,7 @@ ADSHOE8538-9,out_of_stock,74.99,Boxschuhe ADIDAS Box Hog Classic - Schwarz,43 1/
 ADSHOE8538-95,in_stock,74.99,Boxschuhe ADIDAS Box Hog Classic - Schwarz,44,https://phantom-athletics.com/products/boxing-shoes-didas-box-hog-classic
 ADSHOE8538-10,in_stock,74.99,Boxschuhe ADIDAS Box Hog Classic - Schwarz,44 2/3,https://phantom-athletics.com/products/boxing-shoes-didas-box-hog-classic
 ADSHOE8538-105,in_stock,74.99,Boxschuhe ADIDAS Box Hog Classic - Schwarz,45 1/3,https://phantom-athletics.com/products/boxing-shoes-didas-box-hog-classic
-ADSHOE8538-11,in_stock,74.99,Boxschuhe ADIDAS Box Hog Classic - Schwarz,46,https://phantom-athletics.com/products/boxing-shoes-didas-box-hog-classic
+ADSHOE8538-11,out_of_stock,74.99,Boxschuhe ADIDAS Box Hog Classic - Schwarz,46,https://phantom-athletics.com/products/boxing-shoes-didas-box-hog-classic
 PHJOG3869-S,in_stock,69.99,Jogger Apex,S,https://phantom-athletics.com/products/jogger-apex
 PHJOG3869-M,in_stock,69.99,Jogger Apex,M,https://phantom-athletics.com/products/jogger-apex
 PHJOG3869-L,in_stock,69.99,Jogger Apex,L,https://phantom-athletics.com/products/jogger-apex
@@ -1381,7 +1381,7 @@ PHSH3863-S,out_of_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß
 PHSH3863-M,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,M,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
 PHSH3863-L,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,L,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
 PHSH3863-XL,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,XL,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
-PHSH3863-XXL,out_of_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,XXL,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
+PHSH3863-XXL,in_stock,32.99,Oversize T-Shirt DON'T TREAD ON ME - Schwarz/Weiß,XXL,https://phantom-athletics.com/products/oversize-t-shirt-dont-tread-on-me-black-white
 PHSHO3898-S,in_stock,54.99,Fightshorts FUSION-R GHOST,S,https://phantom-athletics.com/products/fightshorts-fusion-r-ghost
 PHSHO3898-M,in_stock,54.99,Fightshorts FUSION-R GHOST,M,https://phantom-athletics.com/products/fightshorts-fusion-r-ghost
 PHSHO3898-L,in_stock,54.99,Fightshorts FUSION-R GHOST,L,https://phantom-athletics.com/products/fightshorts-fusion-r-ghost
@@ -1590,7 +1590,7 @@ NISHOE2952-001-8,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,41,h
 NISHOE2952-001-85,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,42,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
 NISHOE2952-001-9,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,42 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
 NISHOE2952-001-95,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,43,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
-NISHOE2952-001-10,in_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,44,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
+NISHOE2952-001-10,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,44,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
 NISHOE2952-001-105,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,44 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
 NISHOE2952-001-11,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,45,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
 NISHOE2952-001-115,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Schwarz/Weiß,45 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-tawa
@@ -1846,7 +1846,7 @@ PHBG3807-16,in_stock,53.99,Boxhandschuhe MEXICO - Orange/Silber,16 OZ,https://ph
 PHBG3803-10,in_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3803-12,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3803-14,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
-PHBG3803-16,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
+PHBG3803-16,in_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3799-10,in_stock,89.99,Boxhandschuhe MEXICO - Grün/Gold,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-green-gold
 PHBG3799-12,in_stock,89.99,Boxhandschuhe MEXICO - Grün/Gold,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-green-gold
 PHBG3799-14,out_of_stock,89.99,Boxhandschuhe MEXICO - Grün/Gold,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-green-gold
@@ -2027,13 +2027,13 @@ PHSH3698-XL,in_stock,19.99,T-Shirt APEX - Schwarz,XL,https://phantom-athletics.c
 PHSH3698-XXL,in_stock,19.99,T-Shirt APEX - Schwarz,XXL,https://phantom-athletics.com/products/t-shirt-apex-black-gray
 PHHO3697-S,out_of_stock,69.99,Hoodie Zero - Schwarz/Grau,S,https://phantom-athletics.com/products/hoodie-zero-black-gray
 PHHO3697-M,in_stock,69.99,Hoodie Zero - Schwarz/Grau,M,https://phantom-athletics.com/products/hoodie-zero-black-gray
-PHHO3697-L,in_stock,69.99,Hoodie Zero - Schwarz/Grau,L,https://phantom-athletics.com/products/hoodie-zero-black-gray
+PHHO3697-L,out_of_stock,69.99,Hoodie Zero - Schwarz/Grau,L,https://phantom-athletics.com/products/hoodie-zero-black-gray
 PHHO3697-XL,in_stock,69.99,Hoodie Zero - Schwarz/Grau,XL,https://phantom-athletics.com/products/hoodie-zero-black-gray
 PHHO3697-XXL,in_stock,69.99,Hoodie Zero - Schwarz/Grau,XXL,https://phantom-athletics.com/products/hoodie-zero-black-gray
 ADSHOE9162-75,out_of_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,41 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
 ADSHOE9162-8,out_of_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,42,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
 ADSHOE9162-85,in_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,42 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
-ADSHOE9162-9,in_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
+ADSHOE9162-9,out_of_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
 ADSHOE9162-95,in_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,44,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
 ADSHOE9162-10,out_of_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,44 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
 ADSHOE9162-105,out_of_stock,59.99,Boxschuhe ADIDAS Box Hog 2 - Weiß,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-white
@@ -3004,7 +3004,7 @@ PHGI00534-BA4,in_stock,119.99,BJJ Gi Tactic 2.0 - Blau,A4,https://phantom-athlet
 PHGI00534-BA5,in_stock,79.99,BJJ Gi Tactic 2.0 - Blau,A5,https://phantom-athletics.com/products/bjj-gi-tactic-2-0-blue
 PHGI00533-WA1,in_stock,119.99,BJJ Gi Tactic 2.0 - Weiß,A1,https://phantom-athletics.com/products/bjj-gi-tactic-2-0-white
 PHGI00533-WA2,in_stock,119.99,BJJ Gi Tactic 2.0 - Weiß,A2,https://phantom-athletics.com/products/bjj-gi-tactic-2-0-white
-PHGI00533-WA3,out_of_stock,119.99,BJJ Gi Tactic 2.0 - Weiß,A3,https://phantom-athletics.com/products/bjj-gi-tactic-2-0-white
+PHGI00533-WA3,in_stock,119.99,BJJ Gi Tactic 2.0 - Weiß,A3,https://phantom-athletics.com/products/bjj-gi-tactic-2-0-white
 PHGI00533-WA4,in_stock,119.99,BJJ Gi Tactic 2.0 - Weiß,A4,https://phantom-athletics.com/products/bjj-gi-tactic-2-0-white
 PHGI00533-WA5,in_stock,119.99,BJJ Gi Tactic 2.0 - Weiß,A5,https://phantom-athletics.com/products/bjj-gi-tactic-2-0-white
 DCMG029,out_of_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - Blackarts 2.0,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-blackarts-2-0
@@ -3046,7 +3046,7 @@ SJCAPTAIN-B,in_stock,21.99,Safejawz Zahnschutz - Marvel Captain America,Default 
 SJPANTHER-S,in_stock,21.99,Safejawz Zahnschutz - Marvel Black Panther,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-black-panther
 SJHULK-G,in_stock,21.99,Safejawz Zahnschutz - Marvel Hulk,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-hulk
 SJDEADPOOL-R,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Deadpool,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-deadpool
-SJORTHOVENOM-S,in_stock,29.99,Safejawz Ortho Zahnschutz für Zahnspangen - Marvel Venom,Default Title,https://phantom-athletics.com/products/safejawz-ortho-mouthguard-braces-marvel-venom
+SJORTHOVENOM-S,out_of_stock,29.99,Safejawz Ortho Zahnschutz für Zahnspangen - Marvel Venom,Default Title,https://phantom-athletics.com/products/safejawz-ortho-mouthguard-braces-marvel-venom
 SJEXTROFANGZ-S,in_stock,21.99,Safejawz Zahnschutz - Extro Series Fangz - Schwarz,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-extro-series-fangz-black
 SJINTRO-W,in_stock,12.99,Safejawz Zahnschutz - Intro Series - Weiß,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-intro-series-white
 SJINTRO-S,in_stock,12.99,Safejawz Zahnschutz - Intro Series - Schwarz,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-intro-series-black
@@ -3079,7 +3079,7 @@ TWBGBGVL3-12,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Schwarz,12
 TWBGBGVL3-14,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Schwarz,14 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-black
 TWBGBGVL3-16,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Schwarz,16 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-black
 TWSGL7-S,out_of_stock,123.99,Schienbeinschutz TWINS Muay Thai - SGL-7 / SGMC-10,S,https://phantom-athletics.com/products/shinguards-twins-muay-thai-sgl-7-sgmc-10
-TWSGL7-M,in_stock,123.99,Schienbeinschutz TWINS Muay Thai - SGL-7 / SGMC-10,M,https://phantom-athletics.com/products/shinguards-twins-muay-thai-sgl-7-sgmc-10
+TWSGL7-M,out_of_stock,123.99,Schienbeinschutz TWINS Muay Thai - SGL-7 / SGMC-10,M,https://phantom-athletics.com/products/shinguards-twins-muay-thai-sgl-7-sgmc-10
 TWSGL7-L,in_stock,123.99,Schienbeinschutz TWINS Muay Thai - SGL-7 / SGMC-10,L,https://phantom-athletics.com/products/shinguards-twins-muay-thai-sgl-7-sgmc-10
 TWSGL7-XL,in_stock,123.99,Schienbeinschutz TWINS Muay Thai - SGL-7 / SGMC-10,XL,https://phantom-athletics.com/products/shinguards-twins-muay-thai-sgl-7-sgmc-10
 TWBGBGNV2-10,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BG-N V2 - Schwarz,10 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bg-n-v2-black
@@ -3092,7 +3092,7 @@ ADSHOE2730-85,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,42 2/3,htt
 ADSHOE2730-9,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
 ADSHOE2730-95,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,44,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
 ADSHOE2730-10,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,44 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
-ADSHOE2730-105,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
+ADSHOE2730-105,in_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
 ADSHOE2730-11,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,46,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
 PHSG2062,out_of_stock,26.99,Schienbeinschutz Impact - Blackout Edition,Default Title,https://phantom-athletics.com/products/schienbeinschutz-impact-blackout-edition
 SDMG6954,in_stock,19.90,Shock Doctor Zahnschutz Gel Max Power Trans Blue,Default Title,https://phantom-athletics.com/products/zahnschutz-gel-max-power-trans-blue
@@ -3787,7 +3787,7 @@ PHSHEVO3037-S,out_of_stock,19.99,Trainingsshirt EVO Slasher,S,https://phantom-at
 PHSHEVO3037-M,in_stock,19.99,Trainingsshirt EVO Slasher,M,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3037-L,in_stock,19.99,Trainingsshirt EVO Slasher,L,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3037-XL,in_stock,19.99,Trainingsshirt EVO Slasher,XL,https://phantom-athletics.com/products/training-shirt-evo-slasher
-PHSHEVO3037-XXL,out_of_stock,19.99,Trainingsshirt EVO Slasher,XXL,https://phantom-athletics.com/products/training-shirt-evo-slasher
+PHSHEVO3037-XXL,in_stock,19.99,Trainingsshirt EVO Slasher,XXL,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3035-S,out_of_stock,39.99,Trainingsshirt EVO Werewolf,S,https://phantom-athletics.com/products/training-shirt-evo-werewolf
 PHSHEVO3035-M,in_stock,39.99,Trainingsshirt EVO Werewolf,M,https://phantom-athletics.com/products/training-shirt-evo-werewolf
 PHSHEVO3035-L,in_stock,39.99,Trainingsshirt EVO Werewolf,L,https://phantom-athletics.com/products/training-shirt-evo-werewolf
@@ -3964,7 +3964,7 @@ ADSHOE0561-75,out_of_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,41 1/3,htt
 ADSHOE0561-8,out_of_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,42,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
 ADSHOE0561-85,in_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,42 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
 ADSHOE0561-9,in_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,43 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
-ADSHOE0561-95,out_of_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,44,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
+ADSHOE0561-95,in_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,44,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
 ADSHOE0561-10,out_of_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,44 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
 ADSHOE0561-105,out_of_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
 ADSHOE0561-11,in_stock,79.99,Boxschuhe ADIDAS Box Hog 2 - Schwarz,46,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-2-black
@@ -4055,7 +4055,7 @@ PHSHO2978-M,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,M,https://p
 PHSHO2978-L,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,L,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
 PHSHO2978-XL,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,XL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
 PHSHO2978-XXL,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,XXL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
-PHSHO2977-S,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,S,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
+PHSHO2977-S,out_of_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,S,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
 PHSHO2977-M,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,M,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
 PHSHO2977-L,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,L,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
 PHSHO2977-XL,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,XL,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
@@ -4906,7 +4906,7 @@ NISHOE2952-004-85,in_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,42,https
 NISHOE2952-004-9,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,42 1/2,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
 NISHOE2952-004-95,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,43,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
 NISHOE2952-004-10,in_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,44,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
-NISHOE2952-004-105,in_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,44 1/2,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
+NISHOE2952-004-105,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,44 1/2,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
 NISHOE2952-004-11,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,45,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
 NISHOE2952-004-115,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,45 1/2,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
 NISHOE2952-004-12,out_of_stock,119.99,Ringerschuhe NIKE Tawa - Blau/Schwarz,46,https://phantom-athletics.com/products/ringerschuhe-nike-tawa-blau-schwarz
@@ -5166,7 +5166,7 @@ PHBG2590-10,in_stock,69.99,Boxhandschuhe Muay Thai - Limited Edition,10 OZ,https
 PHBG2590-12,out_of_stock,69.99,Boxhandschuhe Muay Thai - Limited Edition,12 OZ,https://phantom-athletics.com/products/boxhandschuhe-muay-thai-weiss-gold
 PHBG2590-14,out_of_stock,69.99,Boxhandschuhe Muay Thai - Limited Edition,14 OZ,https://phantom-athletics.com/products/boxhandschuhe-muay-thai-weiss-gold
 PHBG2590-16,out_of_stock,69.99,Boxhandschuhe Muay Thai - Limited Edition,16 OZ,https://phantom-athletics.com/products/boxhandschuhe-muay-thai-weiss-gold
-PHSHEVO2595-S,in_stock,39.99,Trainingsshirt EVO Germany,S,https://phantom-athletics.com/products/trainingsshirt-evo-germany
+PHSHEVO2595-S,out_of_stock,39.99,Trainingsshirt EVO Germany,S,https://phantom-athletics.com/products/trainingsshirt-evo-germany
 PHSHEVO2595-M,in_stock,39.99,Trainingsshirt EVO Germany,M,https://phantom-athletics.com/products/trainingsshirt-evo-germany
 PHSHEVO2595-L,in_stock,39.99,Trainingsshirt EVO Germany,L,https://phantom-athletics.com/products/trainingsshirt-evo-germany
 PHSHEVO2595-XL,in_stock,39.99,Trainingsshirt EVO Germany,XL,https://phantom-athletics.com/products/trainingsshirt-evo-germany
@@ -5281,7 +5281,7 @@ PHRG2563-XL,in_stock,49.99,Rashguard RANKED - Lila,XL,https://phantom-athletics.
 PHRG2563-XXL,in_stock,49.99,Rashguard RANKED - Lila,XXL,https://phantom-athletics.com/products/rashguard-ranked-purple
 PHRG2562-S,in_stock,49.99,Rashguard RANKED - Blau,S,https://phantom-athletics.com/products/rashguard-ranked-blue
 PHRG2562-M,in_stock,49.99,Rashguard RANKED - Blau,M,https://phantom-athletics.com/products/rashguard-ranked-blue
-PHRG2562-L,in_stock,49.99,Rashguard RANKED - Blau,L,https://phantom-athletics.com/products/rashguard-ranked-blue
+PHRG2562-L,out_of_stock,49.99,Rashguard RANKED - Blau,L,https://phantom-athletics.com/products/rashguard-ranked-blue
 PHRG2562-XL,in_stock,49.99,Rashguard RANKED - Blau,XL,https://phantom-athletics.com/products/rashguard-ranked-blue
 PHRG2562-XXL,in_stock,49.99,Rashguard RANKED - Blau,XXL,https://phantom-athletics.com/products/rashguard-ranked-blue
 PHRG2561-S,out_of_stock,49.99,Rashguard RANKED - Weiß,S,https://phantom-athletics.com/products/rashguard-ranked-white
@@ -5761,9 +5761,9 @@ PHSHEVO2038-M,in_stock,39.99,Trainingsshirt EVO Camo - Rot,M,https://phantom-ath
 PHSHEVO2038-L,in_stock,39.99,Trainingsshirt EVO Camo - Rot,L,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
 PHSHEVO2038-XL,in_stock,39.99,Trainingsshirt EVO Camo - Rot,XL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
 PHSHEVO2038-XXL,in_stock,39.99,Trainingsshirt EVO Camo - Rot,XXL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
-PHSHEVO2039-S,in_stock,19.99,Trainingsshirt EVO Camo - Neon,S,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
+PHSHEVO2039-S,out_of_stock,19.99,Trainingsshirt EVO Camo - Neon,S,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHSHEVO2039-M,in_stock,19.99,Trainingsshirt EVO Camo - Neon,M,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
-PHSHEVO2039-L,out_of_stock,19.99,Trainingsshirt EVO Camo - Neon,L,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
+PHSHEVO2039-L,in_stock,19.99,Trainingsshirt EVO Camo - Neon,L,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHSHEVO2039-XL,in_stock,19.99,Trainingsshirt EVO Camo - Neon,XL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHSHEVO2039-XXL,in_stock,19.99,Trainingsshirt EVO Camo - Neon,XXL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHCAP1950,in_stock,29.99,Cap Laser Sport,Default Title,https://phantom-athletics.com/products/cap-laser-sport
@@ -5834,7 +5834,7 @@ PHBALL1757,out_of_stock,69.99,Phantom Training Ball,Default Title,https://phanto
 PHSTRIKE1801,in_stock,47.99,Phantom Strike Trainer,Default Title,https://phantom-athletics.com/products/phantom-strike-trainer
 PHWR1726,in_stock,22.99,Boxbandagen Set Impact (250/400 cm),250cm,https://phantom-athletics.com/products/boxing-handwraps-set-impact
 PHWR1725,in_stock,22.99,Boxbandagen Set Impact (250/400 cm),400 cm,https://phantom-athletics.com/products/boxing-handwraps-set-impact
-PHWR1723,out_of_stock,6.99,Boxbandagen Impact - Schwarz (250/400 cm),250cm,https://phantom-athletics.com/products/boxing-handwraps-impact
+PHWR1723,in_stock,6.99,Boxbandagen Impact - Schwarz (250/400 cm),250cm,https://phantom-athletics.com/products/boxing-handwraps-impact
 PHWR1721,in_stock,8.99,Boxbandagen Impact - Schwarz (250/400 cm),400cm,https://phantom-athletics.com/products/boxing-handwraps-impact
 PHWR1724,in_stock,4.99,Boxbandagen Impact - Weiß (250/400 cm),250cm,https://phantom-athletics.com/products/boxing-handwraps-impact-white
 PHWR1722,in_stock,4.99,Boxbandagen Impact - Weiß (250/400 cm),400cm,https://phantom-athletics.com/products/boxing-handwraps-impact-white
@@ -6058,7 +6058,7 @@ PHSHOCOMP521-SM,out_of_stock,59.99,Tights Vector,M,https://phantom-athletics.com
 PHSHOCOMP521-SL,out_of_stock,59.99,Tights Vector,L,https://phantom-athletics.com/products/leggings-vector
 PHSHOCOMP521-SXL,out_of_stock,59.99,Tights Vector,XL,https://phantom-athletics.com/products/leggings-vector
 PHSHOCOMP521-SXXL,out_of_stock,59.99,Tights Vector,XXL,https://phantom-athletics.com/products/leggings-vector
-PHWR1656-SM,in_stock,29.99,Boxbandagen Impact Gel,S/M,https://phantom-athletics.com/products/boxing-handwraps-impact-gel
+PHWR1656-SM,out_of_stock,29.99,Boxbandagen Impact Gel,S/M,https://phantom-athletics.com/products/boxing-handwraps-impact-gel
 PHWR1656-LXL,out_of_stock,29.99,Boxbandagen Impact Gel,L/XL,https://phantom-athletics.com/products/boxing-handwraps-impact-gel
 PHWR2783-250,in_stock,5.99,Boxbandagen MT-Pro (250/450 cm),250CM,https://phantom-athletics.com/products/boxing-handwraps-mt-pro
 PHWR2783-450,in_stock,12.99,Boxbandagen MT-Pro (250/450 cm),450CM,https://phantom-athletics.com/products/boxing-handwraps-mt-pro
