@@ -805,7 +805,7 @@ PHSH3997-M,in_stock,19.99,T-Shirt Classic - Sage,M,https://phantom-athletics.com
 PHSH3997-L,in_stock,19.99,T-Shirt Classic - Sage,L,https://phantom-athletics.com/products/t-shirt-classic-sage
 PHSH3997-XL,in_stock,19.99,T-Shirt Classic - Sage,XL,https://phantom-athletics.com/products/t-shirt-classic-sage
 PHSH3997-XXL,in_stock,19.99,T-Shirt Classic - Sage,XXL,https://phantom-athletics.com/products/t-shirt-classic-sage
-PHSH3987-S,in_stock,14.99,Sleeveless Shirt Legacy - Sage,S,https://phantom-athletics.com/products/sleeveless-shirt-legacy-sage
+PHSH3987-S,out_of_stock,14.99,Sleeveless Shirt Legacy - Sage,S,https://phantom-athletics.com/products/sleeveless-shirt-legacy-sage
 PHSH3987-M,in_stock,14.99,Sleeveless Shirt Legacy - Sage,M,https://phantom-athletics.com/products/sleeveless-shirt-legacy-sage
 PHSH3987-L,in_stock,14.99,Sleeveless Shirt Legacy - Sage,L,https://phantom-athletics.com/products/sleeveless-shirt-legacy-sage
 PHSH3987-XL,in_stock,14.99,Sleeveless Shirt Legacy - Sage,XL,https://phantom-athletics.com/products/sleeveless-shirt-legacy-sage
@@ -914,7 +914,7 @@ ADSHOE1348-7,out_of_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunk
 ADSHOE1348-75,out_of_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,41 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
 ADSHOE1348-8,in_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,42,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
 ADSHOE1348-85,in_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,42 2/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
-ADSHOE1348-9,in_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,43 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
+ADSHOE1348-9,out_of_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,43 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
 ADSHOE1348-95,in_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,44,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
 ADSHOE1348-10,in_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,44 2/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
 ADSHOE1348-105,in_stock,49.99,Ringerschuhe Adidas Havoc Plus - Rot/Silber/Dunkelblau,45 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-plus-red-silver-blue
@@ -954,7 +954,7 @@ ADSHOE4386-7,out_of_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/
 ADSHOE4386-75,in_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,41 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
 ADSHOE4386-8,out_of_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,42,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
 ADSHOE4386-85,out_of_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,42 2/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
-ADSHOE4386-9,in_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,43 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
+ADSHOE4386-9,out_of_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,43 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
 ADSHOE4386-95,in_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,44,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
 ADSHOE4386-10,in_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,44 2/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
 ADSHOE4386-105,in_stock,49.99,Ringerschuhe Adidas Havoc Prime - Schwarz/Weiß/Lila,45 1/3,https://phantom-athletics.com/products/wrestling-shoe-adidas-havoc-hvc-prime-black-white-purple
@@ -1082,7 +1082,7 @@ PHSHTR650LS-GL,in_stock,20.99,Trainingsshirt Tactic - Langarm - Grün,L,https://
 PHSHTR650LS-GXL,in_stock,20.99,Trainingsshirt Tactic - Langarm - Grün,XL,https://phantom-athletics.com/products/training-shirt-tactic-longsleeve-green
 PHSHTR650LS-GXXL,in_stock,20.99,Trainingsshirt Tactic - Langarm - Grün,XXL,https://phantom-athletics.com/products/training-shirt-tactic-longsleeve-green
 PHSHTR648NS-GS,out_of_stock,29.99,Trainingsshirt Tactic - Ärmellos - Grün,S,https://phantom-athletics.com/products/training-shirt-tactic-sleeveless-green
-PHSHTR648NS-GM,in_stock,29.99,Trainingsshirt Tactic - Ärmellos - Grün,M,https://phantom-athletics.com/products/training-shirt-tactic-sleeveless-green
+PHSHTR648NS-GM,out_of_stock,29.99,Trainingsshirt Tactic - Ärmellos - Grün,M,https://phantom-athletics.com/products/training-shirt-tactic-sleeveless-green
 PHSHTR648NS-GL,out_of_stock,29.99,Trainingsshirt Tactic - Ärmellos - Grün,L,https://phantom-athletics.com/products/training-shirt-tactic-sleeveless-green
 PHSHTR648NS-GXL,in_stock,29.99,Trainingsshirt Tactic - Ärmellos - Grün,XL,https://phantom-athletics.com/products/training-shirt-tactic-sleeveless-green
 PHSHTR648NS-GXXL,in_stock,29.99,Trainingsshirt Tactic - Ärmellos - Grün,XXL,https://phantom-athletics.com/products/training-shirt-tactic-sleeveless-green
@@ -2087,7 +2087,7 @@ PHMG3721,out_of_stock,49.99,Zahnschutz ELITE - Sak Yant,Default Title,https://ph
 PHMG3720,out_of_stock,49.99,Zahnschutz ELITE - Sparring,Default Title,https://phantom-athletics.com/products/mouthguard-elite-sparring
 PHMG3719,out_of_stock,39.99,Zahnschutz ELITE - Two Serious,Default Title,https://phantom-athletics.com/products/mouthguard-elite-two-serious
 PHMG3718,out_of_stock,49.99,Zahnschutz ELITE - Demon,Default Title,https://phantom-athletics.com/products/mouthguard-elite-demon
-PHMG3717,in_stock,49.99,Zahnschutz ELITE - German Flag,Default Title,https://phantom-athletics.com/products/mouthguard-elite-german-flag
+PHMG3717,out_of_stock,49.99,Zahnschutz ELITE - German Flag,Default Title,https://phantom-athletics.com/products/mouthguard-elite-german-flag
 PHMG3716,out_of_stock,49.99,Zahnschutz ELITE - Germany,Default Title,https://phantom-athletics.com/products/mouthguard-elite-germany
 PHMG3715,out_of_stock,49.99,Zahnschutz ELITE - Ruthless,Default Title,https://phantom-athletics.com/products/mouthguard-elite-ruthless
 PHMG3714,out_of_stock,49.99,Zahnschutz ELITE - Vantage,Default Title,https://phantom-athletics.com/products/mouthguard-elite-vantage
@@ -3788,7 +3788,7 @@ PHSHEVO3037-S,out_of_stock,19.99,Trainingsshirt EVO Slasher,S,https://phantom-at
 PHSHEVO3037-M,in_stock,19.99,Trainingsshirt EVO Slasher,M,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3037-L,in_stock,19.99,Trainingsshirt EVO Slasher,L,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3037-XL,in_stock,19.99,Trainingsshirt EVO Slasher,XL,https://phantom-athletics.com/products/training-shirt-evo-slasher
-PHSHEVO3037-XXL,in_stock,19.99,Trainingsshirt EVO Slasher,XXL,https://phantom-athletics.com/products/training-shirt-evo-slasher
+PHSHEVO3037-XXL,out_of_stock,19.99,Trainingsshirt EVO Slasher,XXL,https://phantom-athletics.com/products/training-shirt-evo-slasher
 PHSHEVO3035-S,out_of_stock,39.99,Trainingsshirt EVO Werewolf,S,https://phantom-athletics.com/products/training-shirt-evo-werewolf
 PHSHEVO3035-M,in_stock,39.99,Trainingsshirt EVO Werewolf,M,https://phantom-athletics.com/products/training-shirt-evo-werewolf
 PHSHEVO3035-L,in_stock,39.99,Trainingsshirt EVO Werewolf,L,https://phantom-athletics.com/products/training-shirt-evo-werewolf
@@ -4057,7 +4057,7 @@ PHSHO2978-L,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,L,https://p
 PHSHO2978-XL,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,XL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
 PHSHO2978-XXL,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,XXL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
 PHSHO2977-S,out_of_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,S,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
-PHSHO2977-M,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,M,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
+PHSHO2977-M,out_of_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,M,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
 PHSHO2977-L,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,L,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
 PHSHO2977-XL,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,XL,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
 PHSHO2977-XXL,in_stock,49.99,Muay Thai Shorts Camo Tiger - Grau,XXL,https://phantom-athletics.com/products/muay-thai-shorts-camo-tiger-gray
@@ -5764,7 +5764,7 @@ PHSHEVO2038-XL,in_stock,39.99,Trainingsshirt EVO Camo - Rot,XL,https://phantom-a
 PHSHEVO2038-XXL,in_stock,39.99,Trainingsshirt EVO Camo - Rot,XXL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
 PHSHEVO2039-S,out_of_stock,19.99,Trainingsshirt EVO Camo - Neon,S,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHSHEVO2039-M,in_stock,19.99,Trainingsshirt EVO Camo - Neon,M,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
-PHSHEVO2039-L,in_stock,19.99,Trainingsshirt EVO Camo - Neon,L,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
+PHSHEVO2039-L,out_of_stock,19.99,Trainingsshirt EVO Camo - Neon,L,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHSHEVO2039-XL,in_stock,19.99,Trainingsshirt EVO Camo - Neon,XL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHSHEVO2039-XXL,in_stock,19.99,Trainingsshirt EVO Camo - Neon,XXL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHCAP1950,in_stock,29.99,Cap Laser Sport,Default Title,https://phantom-athletics.com/products/cap-laser-sport
