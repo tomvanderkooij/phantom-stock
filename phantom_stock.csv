@@ -3044,7 +3044,7 @@ OPSILVER-SR,in_stock,14.99,OPRO Zahnschutz - UFC Silver Level - Schwarz/Rot,Defa
 OPBRONZE-W,in_stock,9.99,OPRO Zahnschutz - UFC Bronze Level - Weiß,Default Title,https://phantom-athletics.com/products/opro-mouthguard-ufc-bronze-level-white
 OPBRONZE-S,in_stock,9.99,OPRO Zahnschutz - UFC Bronze Level - Schwarz,Default Title,https://phantom-athletics.com/products/opro-mouthguard-ufc-bronze-level-black
 SJCAPTAIN-B,in_stock,21.99,Safejawz Zahnschutz - Marvel Captain America,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-captain-america
-SJPANTHER-S,in_stock,21.99,Safejawz Zahnschutz - Marvel Black Panther,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-black-panther
+SJPANTHER-S,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Black Panther,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-black-panther
 SJHULK-G,in_stock,21.99,Safejawz Zahnschutz - Marvel Hulk,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-hulk
 SJDEADPOOL-R,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Deadpool,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-deadpool
 SJORTHOVENOM-S,out_of_stock,29.99,Safejawz Ortho Zahnschutz für Zahnspangen - Marvel Venom,Default Title,https://phantom-athletics.com/products/safejawz-ortho-mouthguard-braces-marvel-venom
@@ -4052,7 +4052,7 @@ PHSHEVO2994-L,in_stock,39.99,Trainingsshirt EVO Mexico,L,https://phantom-athleti
 PHSHEVO2994-XL,in_stock,39.99,Trainingsshirt EVO Mexico,XL,https://phantom-athletics.com/products/training-shirt-evo-mexico
 PHSHEVO2994-XXL,in_stock,39.99,Trainingsshirt EVO Mexico,XXL,https://phantom-athletics.com/products/training-shirt-evo-mexico
 PHSHO2978-S,out_of_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,S,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
-PHSHO2978-M,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,M,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
+PHSHO2978-M,out_of_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,M,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
 PHSHO2978-L,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,L,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
 PHSHO2978-XL,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,XL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
 PHSHO2978-XXL,in_stock,59.99,Fightshorts FUSION 2in1 Camo Tiger - Grau,XXL,https://phantom-athletics.com/products/fightshorts-fusion-2in1-camo-tiger-gray
@@ -4119,7 +4119,7 @@ PHSHO2960-XXL,in_stock,49.99,Fightshorts FUSION Tiger,XXL,https://phantom-athlet
 PHSHO2959-S,in_stock,49.99,Muay Thai Shorts Sak Yant - Schwarz/Gold,S,https://phantom-athletics.com/products/muay-thai-shorts-sak-yant-black-gold
 PHSHO2959-M,out_of_stock,49.99,Muay Thai Shorts Sak Yant - Schwarz/Gold,M,https://phantom-athletics.com/products/muay-thai-shorts-sak-yant-black-gold
 PHSHO2959-L,out_of_stock,49.99,Muay Thai Shorts Sak Yant - Schwarz/Gold,L,https://phantom-athletics.com/products/muay-thai-shorts-sak-yant-black-gold
-PHSHO2959-XL,in_stock,49.99,Muay Thai Shorts Sak Yant - Schwarz/Gold,XL,https://phantom-athletics.com/products/muay-thai-shorts-sak-yant-black-gold
+PHSHO2959-XL,out_of_stock,49.99,Muay Thai Shorts Sak Yant - Schwarz/Gold,XL,https://phantom-athletics.com/products/muay-thai-shorts-sak-yant-black-gold
 PHSHO2959-XXL,in_stock,49.99,Muay Thai Shorts Sak Yant - Schwarz/Gold,XXL,https://phantom-athletics.com/products/muay-thai-shorts-sak-yant-black-gold
 NISHOE4474-121-7,out_of_stock,149.99,Ringerschuhe NIKE Tawa - SE,40,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-se
 NISHOE4474-121-75,out_of_stock,149.99,Ringerschuhe NIKE Tawa - SE,40 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-tawa-se
@@ -5254,7 +5254,7 @@ PHMASK1020-M,in_stock,99.99,Phantom Trainingsmaske - Mystery Mask,M,https://phan
 PHMASK1020-L,in_stock,99.99,Phantom Trainingsmaske - Mystery Mask,L,https://phantom-athletics.com/products/phantom-trainingsmaske-mystery-mask
 PHSHEVO2546-S,in_stock,39.99,Trainingsshirt EVO Tiger Unit - Schwarz,S,https://phantom-athletics.com/products/training-shirt-tiger-unit
 PHSHEVO2546-M,in_stock,39.99,Trainingsshirt EVO Tiger Unit - Schwarz,M,https://phantom-athletics.com/products/training-shirt-tiger-unit
-PHSHEVO2546-L,in_stock,39.99,Trainingsshirt EVO Tiger Unit - Schwarz,L,https://phantom-athletics.com/products/training-shirt-tiger-unit
+PHSHEVO2546-L,out_of_stock,39.99,Trainingsshirt EVO Tiger Unit - Schwarz,L,https://phantom-athletics.com/products/training-shirt-tiger-unit
 PHSHEVO2546-XL,in_stock,39.99,Trainingsshirt EVO Tiger Unit - Schwarz,XL,https://phantom-athletics.com/products/training-shirt-tiger-unit
 PHSHEVO2546-XXL,in_stock,39.99,Trainingsshirt EVO Tiger Unit - Schwarz,XXL,https://phantom-athletics.com/products/training-shirt-tiger-unit
 PHSHEVO2544-S,out_of_stock,39.99,Trainingsshirt EVO Supporter - Schwarz,S,https://phantom-athletics.com/products/training-shirt-supporter
