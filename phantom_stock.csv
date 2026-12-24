@@ -477,7 +477,7 @@ PHHO4210-S,out_of_stock,69.99,Trainingsjacke DMC Half-Zip,S,https://phantom-athl
 PHHO4210-M,in_stock,69.99,Trainingsjacke DMC Half-Zip,M,https://phantom-athletics.com/products/track-jacket-dmc-half-zip
 PHHO4210-L,in_stock,69.99,Trainingsjacke DMC Half-Zip,L,https://phantom-athletics.com/products/track-jacket-dmc-half-zip
 PHHO4210-XL,in_stock,69.99,Trainingsjacke DMC Half-Zip,XL,https://phantom-athletics.com/products/track-jacket-dmc-half-zip
-PHHO4210-XXL,in_stock,69.99,Trainingsjacke DMC Half-Zip,XXL,https://phantom-athletics.com/products/track-jacket-dmc-half-zip
+PHHO4210-XXL,out_of_stock,69.99,Trainingsjacke DMC Half-Zip,XXL,https://phantom-athletics.com/products/track-jacket-dmc-half-zip
 PHHO4210-XXXL,in_stock,69.99,Trainingsjacke DMC Half-Zip,3XL,https://phantom-athletics.com/products/track-jacket-dmc-half-zip
 PHHO4249-S,out_of_stock,69.99,Trainingsjacke DMC - Team Germany - Weiß,S,https://phantom-athletics.com/products/track-jacket-dmc-team-germany-white
 PHHO4249-M,in_stock,69.99,Trainingsjacke DMC - Team Germany - Weiß,M,https://phantom-athletics.com/products/track-jacket-dmc-team-germany-white
@@ -1872,9 +1872,9 @@ PHBG3795-12,in_stock,62.99,Boxhandschuhe MEXICO - Silber/Rot,12 OZ,https://phant
 PHBG3795-14,out_of_stock,62.99,Boxhandschuhe MEXICO - Silber/Rot,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-silver-red
 PHBG3795-16,in_stock,62.99,Boxhandschuhe MEXICO - Silber/Rot,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-silver-red
 PHBG3791-10,in_stock,89.99,Boxhandschuhe MEXICO - Rot/Weiß,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-red-white
-PHBG3791-12,in_stock,89.99,Boxhandschuhe MEXICO - Rot/Weiß,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-red-white
+PHBG3791-12,out_of_stock,89.99,Boxhandschuhe MEXICO - Rot/Weiß,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-red-white
 PHBG3791-14,out_of_stock,89.99,Boxhandschuhe MEXICO - Rot/Weiß,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-red-white
-PHBG3791-16,in_stock,89.99,Boxhandschuhe MEXICO - Rot/Weiß,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-red-white
+PHBG3791-16,out_of_stock,89.99,Boxhandschuhe MEXICO - Rot/Weiß,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-red-white
 PHBG3811-10,in_stock,89.99,Boxhandschuhe MEXICO - Gold,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-gold
 PHBG3811-12,in_stock,89.99,Boxhandschuhe MEXICO - Gold,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-gold
 PHBG3811-14,out_of_stock,89.99,Boxhandschuhe MEXICO - Gold,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-gold
@@ -2956,11 +2956,11 @@ TWBGBGVL3AIR-R14,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 AIR 
 TWBGBGVL3AIR-R16,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 AIR - Rot,16 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-air-red
 TWBGBGVL3-W10,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Weiß,10 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-white
 TWBGBGVL3-W12,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Weiß,12 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-white
-TWBGBGVL3-W14,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Weiß,14 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-white
+TWBGBGVL3-W14,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Weiß,14 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-white
 TWBGBGVL3-W16,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Weiß,16 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-white
 TWBGBGVL3-R10,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Rot,10 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-red
 TWBGBGVL3-R12,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Rot,12 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-red
-TWBGBGVL3-R14,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Rot,14 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-red
+TWBGBGVL3-R14,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Rot,14 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-red
 TWBGBGVL3-R16,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BGVL 3 - Rot,16 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bgvl-3-red
 FXBSG-S,out_of_stock,119.99,Schienbeinschoner FAIRTEX Muay Thai - FXB-SG,S,https://phantom-athletics.com/products/shinguards-fairtex-muay-thai-fxb-sg
 FXBSG-M,in_stock,119.99,Schienbeinschoner FAIRTEX Muay Thai - FXB-SG,M,https://phantom-athletics.com/products/shinguards-fairtex-muay-thai-fxb-sg
@@ -3100,7 +3100,7 @@ TWSGL7-L,in_stock,123.99,Schienbeinschutz TWINS Muay Thai - SGL-7 / SGMC-10,L,ht
 TWSGL7-XL,in_stock,123.99,Schienbeinschutz TWINS Muay Thai - SGL-7 / SGMC-10,XL,https://phantom-athletics.com/products/shinguards-twins-muay-thai-sgl-7-sgmc-10
 TWBGBGNV2-10,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BG-N V2 - Schwarz,10 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bg-n-v2-black
 TWBGBGNV2-12,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BG-N V2 - Schwarz,12 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bg-n-v2-black
-TWBGBGNV2-14,in_stock,164.99,Boxhandschuhe TWINS Muay Thai - BG-N V2 - Schwarz,14 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bg-n-v2-black
+TWBGBGNV2-14,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BG-N V2 - Schwarz,14 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bg-n-v2-black
 TWBGBGNV2-16,out_of_stock,164.99,Boxhandschuhe TWINS Muay Thai - BG-N V2 - Schwarz,16 OZ,https://phantom-athletics.com/products/boxing-gloves-twins-muay-thai-bg-n-v2-black
 ADSHOE2730-75,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,41 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
 ADSHOE2730-8,out_of_stock,78.99,Boxschuhe ADIDAS Box Hog 4 - Schwarz,42,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-black
@@ -4518,7 +4518,7 @@ PHSHOCOMP2863-M,in_stock,59.99,Tights Camo Tiger,M,https://phantom-athletics.com
 PHSHOCOMP2863-L,in_stock,59.99,Tights Camo Tiger,L,https://phantom-athletics.com/products/tights-tiger-camo
 PHSHOCOMP2863-XL,out_of_stock,59.99,Tights Camo Tiger,XL,https://phantom-athletics.com/products/tights-tiger-camo
 PHSHOCOMP2863-XXL,in_stock,59.99,Tights Camo Tiger,XXL,https://phantom-athletics.com/products/tights-tiger-camo
-PHBAG2748,in_stock,29.99,Rucksack APEX БОРЗ,Default Title,https://phantom-athletics.com/products/backpack-apex-1
+PHBAG2748,out_of_stock,29.99,Rucksack APEX БОРЗ,Default Title,https://phantom-athletics.com/products/backpack-apex-1
 PHWR2775,in_stock,9.99,Boxbandagen - Punchy (250/400 cm),250cm,https://phantom-athletics.com/products/handwraps-punchy
 PHWR2776,in_stock,4.99,Boxbandagen - Punchy (250/400 cm),400cm,https://phantom-athletics.com/products/handwraps-punchy
 PHSHO2869-S,in_stock,49.99,Muay Thai Shorts Camo Tiger,S,https://phantom-athletics.com/products/muay-thai-shorts-tiger-camo
@@ -5775,7 +5775,7 @@ PHSHEVO2040-XXL,in_stock,39.99,Trainingsshirt EVO Camo - Woodland,XXL,https://ph
 PHSHEVO2038-S,out_of_stock,39.99,Trainingsshirt EVO Camo - Rot,S,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
 PHSHEVO2038-M,in_stock,39.99,Trainingsshirt EVO Camo - Rot,M,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
 PHSHEVO2038-L,in_stock,39.99,Trainingsshirt EVO Camo - Rot,L,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
-PHSHEVO2038-XL,in_stock,39.99,Trainingsshirt EVO Camo - Rot,XL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
+PHSHEVO2038-XL,out_of_stock,39.99,Trainingsshirt EVO Camo - Rot,XL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
 PHSHEVO2038-XXL,in_stock,39.99,Trainingsshirt EVO Camo - Rot,XXL,https://phantom-athletics.com/products/trainingsshirt-evo-camo-red
 PHSHEVO2039-S,out_of_stock,19.99,Trainingsshirt EVO Camo - Neon,S,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
 PHSHEVO2039-M,in_stock,19.99,Trainingsshirt EVO Camo - Neon,M,https://phantom-athletics.com/products/trainingsshirt-evo-camo-neon
