@@ -1,4 +1,5 @@
 SKU,Quantity,Price,Title,Variant,ProductURL
+PHBALL4225,in_stock,49.99,Phantom Punching Ball,Schwarz,https://phantom-athletics.com/products/phantom-punching-ball
 ADSHOE2017-7,out_of_stock,85.99,Ringerschuhe ADIDAS Adizero - Blau,40 2/3,https://phantom-athletics.com/products/wrestling-shoes-adidas-adizero-blue
 ADSHOE2017-75,out_of_stock,85.99,Ringerschuhe ADIDAS Adizero - Blau,41 1/3,https://phantom-athletics.com/products/wrestling-shoes-adidas-adizero-blue
 ADSHOE2017-8,out_of_stock,85.99,Ringerschuhe ADIDAS Adizero - Blau,42,https://phantom-athletics.com/products/wrestling-shoes-adidas-adizero-blue
@@ -647,7 +648,7 @@ PHSG4245-SM,out_of_stock,62.99,Schienbeinschutz MEXICO - Titan,S/M,https://phant
 PHSG4245-LXL,out_of_stock,62.99,Schienbeinschutz MEXICO - Titan,L/XL,https://phantom-athletics.com/products/shinguards-mexico-titan
 SJSTORM-W,in_stock,21.99,Safejawz Zahnschutz - Marvel Storm,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-storm
 SJIRONMAN-R,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Ironman,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-ironman
-SJSPIDERMAN-R,in_stock,21.99,Safejawz Zahnschutz - Marvel Spiderman,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-spiderman
+SJSPIDERMAN-R,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Spiderman,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-spiderman
 SJWOLVERINE-Y,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Wolverine,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-wolverine
 SJXMEN-Y,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Xmen,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-xmen
 SJBEAST-B,out_of_stock,21.99,Safejawz Zahnschutz - Marvel Beast,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-beast
@@ -910,7 +911,7 @@ PHSH3999-M,in_stock,15.99,T-Shirt Core,M,https://phantom-athletics.com/products/
 PHSH3999-L,in_stock,15.99,T-Shirt Core,L,https://phantom-athletics.com/products/t-shirt-core
 PHSH3999-XL,in_stock,15.99,T-Shirt Core,XL,https://phantom-athletics.com/products/t-shirt-core
 PHSH3999-XXL,in_stock,15.99,T-Shirt Core,XXL,https://phantom-athletics.com/products/t-shirt-core
-PHSH3996-S,in_stock,15.99,T-Shirt Classic,S,https://phantom-athletics.com/products/t-shirt-classic-black
+PHSH3996-S,out_of_stock,15.99,T-Shirt Classic,S,https://phantom-athletics.com/products/t-shirt-classic-black
 PHSH3996-M,in_stock,15.99,T-Shirt Classic,M,https://phantom-athletics.com/products/t-shirt-classic-black
 PHSH3996-L,in_stock,15.99,T-Shirt Classic,L,https://phantom-athletics.com/products/t-shirt-classic-black
 PHSH3996-XL,in_stock,15.99,T-Shirt Classic,XL,https://phantom-athletics.com/products/t-shirt-classic-black
@@ -1544,7 +1545,7 @@ PHSHO3906-M,in_stock,52.99,Fightshorts FUSION-R Germany - Schwarz/Rot/Gold,M,htt
 PHSHO3906-L,in_stock,52.99,Fightshorts FUSION-R Germany - Schwarz/Rot/Gold,L,https://phantom-athletics.com/products/fightshorts-fusion-r-germany-black-red-gold
 PHSHO3906-XL,in_stock,52.99,Fightshorts FUSION-R Germany - Schwarz/Rot/Gold,XL,https://phantom-athletics.com/products/fightshorts-fusion-r-germany-black-red-gold
 PHSHO3906-XXL,in_stock,52.99,Fightshorts FUSION-R Germany - Schwarz/Rot/Gold,XXL,https://phantom-athletics.com/products/fightshorts-fusion-r-germany-black-red-gold
-PHRG3905-S,in_stock,52.99,Rashguard Germany - Kurzarm - Schwarz/Rot/Gold,S,https://phantom-athletics.com/products/rashguard-germany-shortsleeve-black-red-gold
+PHRG3905-S,out_of_stock,52.99,Rashguard Germany - Kurzarm - Schwarz/Rot/Gold,S,https://phantom-athletics.com/products/rashguard-germany-shortsleeve-black-red-gold
 PHRG3905-M,in_stock,52.99,Rashguard Germany - Kurzarm - Schwarz/Rot/Gold,M,https://phantom-athletics.com/products/rashguard-germany-shortsleeve-black-red-gold
 PHRG3905-L,in_stock,52.99,Rashguard Germany - Kurzarm - Schwarz/Rot/Gold,L,https://phantom-athletics.com/products/rashguard-germany-shortsleeve-black-red-gold
 PHRG3905-XL,in_stock,52.99,Rashguard Germany - Kurzarm - Schwarz/Rot/Gold,XL,https://phantom-athletics.com/products/rashguard-germany-shortsleeve-black-red-gold
@@ -2162,7 +2163,7 @@ PHMG3721,in_stock,49.99,Zahnschutz ELITE - Sak Yant,Default Title,https://phanto
 PHMG3720,in_stock,49.99,Zahnschutz ELITE - Sparring,Default Title,https://phantom-athletics.com/products/mouthguard-elite-sparring
 PHMG3719,in_stock,39.99,Zahnschutz ELITE - Two Serious,Default Title,https://phantom-athletics.com/products/mouthguard-elite-two-serious
 PHMG3718,in_stock,49.99,Zahnschutz ELITE - Demon,Default Title,https://phantom-athletics.com/products/mouthguard-elite-demon
-PHMG3717,in_stock,49.99,Zahnschutz ELITE - German Flag,Default Title,https://phantom-athletics.com/products/mouthguard-elite-german-flag
+PHMG3717,out_of_stock,49.99,Zahnschutz ELITE - German Flag,Default Title,https://phantom-athletics.com/products/mouthguard-elite-german-flag
 PHMG3716,in_stock,49.99,Zahnschutz ELITE - Germany,Default Title,https://phantom-athletics.com/products/mouthguard-elite-germany
 PHMG3715,in_stock,49.99,Zahnschutz ELITE - Ruthless,Default Title,https://phantom-athletics.com/products/mouthguard-elite-ruthless
 PHMG3714,in_stock,49.99,Zahnschutz ELITE - Vantage,Default Title,https://phantom-athletics.com/products/mouthguard-elite-vantage
@@ -2713,7 +2714,7 @@ PHSH3500-M,in_stock,32.99,T-Shirt Germany NBD - Schwarz,M,https://phantom-athlet
 PHSH3500-L,in_stock,32.99,T-Shirt Germany NBD - Schwarz,L,https://phantom-athletics.com/products/t-shirt-germany-nbd-25-black
 PHSH3500-XL,in_stock,32.99,T-Shirt Germany NBD - Schwarz,XL,https://phantom-athletics.com/products/t-shirt-germany-nbd-25-black
 PHSH3500-XXL,in_stock,32.99,T-Shirt Germany NBD - Schwarz,XXL,https://phantom-athletics.com/products/t-shirt-germany-nbd-25-black
-PHSH3509-S,in_stock,19.99,T-Shirt Germany - Schwarz,S,https://phantom-athletics.com/products/t-shirt-germany-25-black
+PHSH3509-S,out_of_stock,19.99,T-Shirt Germany - Schwarz,S,https://phantom-athletics.com/products/t-shirt-germany-25-black
 PHSH3509-M,in_stock,19.99,T-Shirt Germany - Schwarz,M,https://phantom-athletics.com/products/t-shirt-germany-25-black
 PHSH3509-L,in_stock,19.99,T-Shirt Germany - Schwarz,L,https://phantom-athletics.com/products/t-shirt-germany-25-black
 PHSH3509-XL,in_stock,19.99,T-Shirt Germany - Schwarz,XL,https://phantom-athletics.com/products/t-shirt-germany-25-black
@@ -3324,7 +3325,7 @@ PHSHO3238-L,in_stock,49.99,Fightshorts FUSION Green Viper,L,https://phantom-athl
 PHSHO3238-XL,in_stock,49.99,Fightshorts FUSION Green Viper,XL,https://phantom-athletics.com/products/fightshorts-fusion-green-viper
 PHSHO3238-XXL,in_stock,49.99,Fightshorts FUSION Green Viper,XXL,https://phantom-athletics.com/products/fightshorts-fusion-green-viper
 PHSHO3237-S,out_of_stock,49.99,Fightshorts FUSION Black Mamba,S,https://phantom-athletics.com/products/fightshorts-fusion-black-mamba
-PHSHO3237-M,in_stock,29.99,Fightshorts FUSION Black Mamba,M,https://phantom-athletics.com/products/fightshorts-fusion-black-mamba
+PHSHO3237-M,out_of_stock,29.99,Fightshorts FUSION Black Mamba,M,https://phantom-athletics.com/products/fightshorts-fusion-black-mamba
 PHSHO3237-L,out_of_stock,29.99,Fightshorts FUSION Black Mamba,L,https://phantom-athletics.com/products/fightshorts-fusion-black-mamba
 PHSHO3237-XL,out_of_stock,29.99,Fightshorts FUSION Black Mamba,XL,https://phantom-athletics.com/products/fightshorts-fusion-black-mamba
 PHSHO3237-XXL,out_of_stock,29.99,Fightshorts FUSION Black Mamba,XXL,https://phantom-athletics.com/products/fightshorts-fusion-black-mamba
@@ -4360,7 +4361,7 @@ PHBBAG2821-80,out_of_stock,169.99,Boxsack MUAY THAI mit Füllung (80/180 cm),80c
 PHBBAG2821-180,in_stock,169.99,Boxsack MUAY THAI mit Füllung (80/180 cm),180cm,https://phantom-athletics.com/products/heavy-bag-muay-thai-filled
 PHMMAG2301-SM,in_stock,49.99,MMA Sparring Handschuhe APEX - Neon,S/M,https://phantom-athletics.com/products/mma-neon-apex-sparring-neon
 PHMMAG2301-LXL,in_stock,49.99,MMA Sparring Handschuhe APEX - Neon,L/XL,https://phantom-athletics.com/products/mma-neon-apex-sparring-neon
-PHHO2943-S,in_stock,49.99,Trainingsjacke DMC - Team Germany,S,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
+PHHO2943-S,out_of_stock,49.99,Trainingsjacke DMC - Team Germany,S,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
 PHHO2943-M,in_stock,49.99,Trainingsjacke DMC - Team Germany,M,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
 PHHO2943-L,in_stock,49.99,Trainingsjacke DMC - Team Germany,L,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
 PHHO2943-XL,in_stock,49.99,Trainingsjacke DMC - Team Germany,XL,https://phantom-athletics.com/products/trackjacket-dmc-team-germany
@@ -4900,7 +4901,7 @@ PHWS2721-L,in_stock,59.99,Ringertrikot Delta - Grau,L,https://phantom-athletics.
 PHWS2721-XL,in_stock,59.99,Ringertrikot Delta - Grau,XL,https://phantom-athletics.com/products/wrestling-jersey-delta-grau
 PHWS2721-XXL,in_stock,59.99,Ringertrikot Delta - Grau,XXL,https://phantom-athletics.com/products/wrestling-jersey-delta-grau
 PHRG2722-S,in_stock,34.99,Rashguard Delta - Grau,S,https://phantom-athletics.com/products/rashguard-delta-grau
-PHRG2722-M,in_stock,34.99,Rashguard Delta - Grau,M,https://phantom-athletics.com/products/rashguard-delta-grau
+PHRG2722-M,out_of_stock,34.99,Rashguard Delta - Grau,M,https://phantom-athletics.com/products/rashguard-delta-grau
 PHRG2722-L,in_stock,34.99,Rashguard Delta - Grau,L,https://phantom-athletics.com/products/rashguard-delta-grau
 PHRG2722-XL,in_stock,34.99,Rashguard Delta - Grau,XL,https://phantom-athletics.com/products/rashguard-delta-grau
 PHRG2722-XXL,in_stock,34.99,Rashguard Delta - Grau,XXL,https://phantom-athletics.com/products/rashguard-delta-grau
@@ -5663,7 +5664,7 @@ PHBG2368-16,in_stock,59.99,Boxhandschuhe VELCRO,16 OZ,https://phantom-athletics.
 PHBBAGHPERFUF-SW80,out_of_stock,79.99,Boxsack HIGH PERFORMANCE ohne Füllung (80/120/150/180 cm),80cm,https://phantom-athletics.com/products/boxing-bag-high-performance-unfilled
 PHBBAGHPERFUF-SW120,in_stock,99.99,Boxsack HIGH PERFORMANCE ohne Füllung (80/120/150/180 cm),120cm,https://phantom-athletics.com/products/boxing-bag-high-performance-unfilled
 PHBBAGHPERFUF-SW150,out_of_stock,109.99,Boxsack HIGH PERFORMANCE ohne Füllung (80/120/150/180 cm),150cm,https://phantom-athletics.com/products/boxing-bag-high-performance-unfilled
-PHBBAGHPERFUF-SW180,in_stock,129.99,Boxsack HIGH PERFORMANCE ohne Füllung (80/120/150/180 cm),180cm,https://phantom-athletics.com/products/boxing-bag-high-performance-unfilled
+PHBBAGHPERFUF-SW180,out_of_stock,129.99,Boxsack HIGH PERFORMANCE ohne Füllung (80/120/150/180 cm),180cm,https://phantom-athletics.com/products/boxing-bag-high-performance-unfilled
 PHMMAG2327-SM,in_stock,49.99,MMA Sparring Handschuhe APEX - Army,S/M,https://phantom-athletics.com/products/mma-gloves-apex-sparring-army
 PHMMAG2327-LXL,in_stock,49.99,MMA Sparring Handschuhe APEX - Army,L/XL,https://phantom-athletics.com/products/mma-gloves-apex-sparring-army
 PHBAG2245,out_of_stock,79.99,Rucksack TACTIC-S - Woodland Camo,Default Title,https://phantom-athletics.com/products/backpack-tactic-s-woodland-camo
@@ -5767,7 +5768,7 @@ PHGG2034-SM,in_stock,15.99,Tiefschutz APEX,S/M,https://phantom-athletics.com/pro
 PHGG2034-LXL,in_stock,15.99,Tiefschutz APEX,L/XL,https://phantom-athletics.com/products/groinguard-apex
 PHGG2035-SM,in_stock,24.99,Tiefschutz APEX Titan,S/M,https://phantom-athletics.com/products/groinguard-apex-titan
 PHGG2035-LXL,in_stock,24.99,Tiefschutz APEX Titan,L/XL,https://phantom-athletics.com/products/groinguard-apex-titan
-PHPAD2033,in_stock,39.99,Handpratzen APEX,Default Title,https://phantom-athletics.com/products/boxing-pads-apex
+PHPAD2033,out_of_stock,39.99,Handpratzen APEX,Default Title,https://phantom-athletics.com/products/boxing-pads-apex
 PHPAD2032,in_stock,79.99,Kick Pads APEX,Default Title,https://phantom-athletics.com/products/kick-pads-apex
 PHSG2030-SM,in_stock,69.99,Schienbeinschutz APEX Hybrid,S/M,https://phantom-athletics.com/products/shinguards-apex-hybrid
 PHSG2030-LXL,in_stock,69.99,Schienbeinschutz APEX Hybrid,L/XL,https://phantom-athletics.com/products/shinguards-apex-hybrid
@@ -5877,7 +5878,7 @@ PHSOCKS1865-SS,out_of_stock,11.99,Socken Performance - Schwarz,35-38,https://pha
 PHSOCKS1865-SM,in_stock,11.99,Socken Performance - Schwarz,39-42,https://phantom-athletics.com/products/socken-performance-black
 PHSOCKS1865-SL,out_of_stock,11.99,Socken Performance - Schwarz,43-46,https://phantom-athletics.com/products/socken-performance-black
 PHSOCKS1865-WS,out_of_stock,11.99,Socken Performance - Weiß,35-38,https://phantom-athletics.com/products/socken-performance-white
-PHSOCKS1865-WM,in_stock,11.99,Socken Performance - Weiß,39-42,https://phantom-athletics.com/products/socken-performance-white
+PHSOCKS1865-WM,out_of_stock,11.99,Socken Performance - Weiß,39-42,https://phantom-athletics.com/products/socken-performance-white
 PHSOCKS1865-WL,in_stock,11.99,Socken Performance - Weiß,43-46,https://phantom-athletics.com/products/socken-performance-white
 PHMASK1000-S,out_of_stock,119.99,Phantom Trainingsmaske,S,https://phantom-athletics.com/products/phantom-training-mask
 PHMASK1000-M,in_stock,119.99,Phantom Trainingsmaske,M,https://phantom-athletics.com/products/phantom-training-mask
@@ -6049,7 +6050,7 @@ SDGG329-XL,in_stock,29.99,Tiefschutz Ultra Pro,XL,https://phantom-athletics.com/
 SDGG329-XXL,out_of_stock,29.99,Tiefschutz Ultra Pro,XXL,https://phantom-athletics.com/products/shock-doctor-supporter-ultra
 SDMG4100,out_of_stock,19.99,Zahnschutz  Braces für Zahnspange,Oberkiefer,https://phantom-athletics.com/products/mouthguard-double-braces
 SDMG4300,in_stock,24.99,Zahnschutz  Braces für Zahnspange,Ober- und Unterkiefer,https://phantom-athletics.com/products/mouthguard-double-braces
-SDMG6901,in_stock,24.99,Shock Doctor Zahnschutz Gel Max Power Carbon,Default Title,https://phantom-athletics.com/products/mouthguard-gel-max-power-carbon-1
+SDMG6901,out_of_stock,24.99,Shock Doctor Zahnschutz Gel Max Power Carbon,Default Title,https://phantom-athletics.com/products/mouthguard-gel-max-power-carbon-1
 SDMG6100,in_stock,15.99,Shock Doctor Zahnschutz Gel Max,Default Title,https://phantom-athletics.com/products/mouthguard-gel-max
 SDGG213-S,in_stock,24.99,Tiefschutz Core mit Bioflex Cup,S,https://phantom-athletics.com/products/shock-doctor-supporter-core-bioflex
 SDGG213-M,in_stock,24.99,Tiefschutz Core mit Bioflex Cup,M,https://phantom-athletics.com/products/shock-doctor-supporter-core-bioflex
