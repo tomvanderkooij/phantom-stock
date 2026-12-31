@@ -28,7 +28,7 @@ DCMG073,in_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - Leopa
 DCMG072,in_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - Jawesome,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-jawesome
 DCMG071,in_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - ICU,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-icu
 DCMG070,in_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - Heart Breaker,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-heart-breaker
-DCMG069,in_stock,54.99,Damage Control Zahnschutz - Extreme Impact Series - Gold Diamond Grillz,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-gold-diamond-grillz
+DCMG069,out_of_stock,54.99,Damage Control Zahnschutz - Extreme Impact Series - Gold Diamond Grillz,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-gold-diamond-grillz
 DCMG068,in_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - Giga Bite X,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-giga-bite-x
 DCMG067,in_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - Fight!,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-fight
 DCMG066,in_stock,45.99,Damage Control Zahnschutz - Extreme Impact Series - Fight Like A Girl,Default Title,https://phantom-athletics.com/products/damage-control-mouthguard-extreme-impact-series-fight-like-a-girl
@@ -322,7 +322,7 @@ PHSH4336-XXL,out_of_stock,32.99,Oversize Heavy T-Shirt - City Wien,XXL,https://p
 PHSH4337-S,in_stock,32.99,Oversize Heavy T-Shirt - City Hamburg,S,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-hamburg
 PHSH4337-M,in_stock,32.99,Oversize Heavy T-Shirt - City Hamburg,M,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-hamburg
 PHSH4337-L,in_stock,32.99,Oversize Heavy T-Shirt - City Hamburg,L,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-hamburg
-PHSH4337-XL,in_stock,32.99,Oversize Heavy T-Shirt - City Hamburg,XL,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-hamburg
+PHSH4337-XL,out_of_stock,32.99,Oversize Heavy T-Shirt - City Hamburg,XL,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-hamburg
 PHSH4337-XXL,out_of_stock,32.99,Oversize Heavy T-Shirt - City Hamburg,XXL,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-hamburg
 PHSH4338-S,out_of_stock,32.99,Oversize Heavy T-Shirt - City Köln,S,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-cologne
 PHSH4338-M,out_of_stock,32.99,Oversize Heavy T-Shirt - City Köln,M,https://phantom-athletics.com/products/oversize-heavy-t-shirt-city-cologne
@@ -643,7 +643,7 @@ PHBG4242-14,in_stock,89.99,Boxhandschuhe MEXICO - Titan,14 OZ,https://phantom-at
 PHBG4242-16,in_stock,89.99,Boxhandschuhe MEXICO - Titan,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-titan
 PHMMAG4243-SM,in_stock,79.99,MMA Sparring Handschuhe MEXICO - Titan,S/M,https://phantom-athletics.com/products/mma-sparring-gloves-titan
 PHMMAG4243-LXL,in_stock,79.99,MMA Sparring Handschuhe MEXICO - Titan,L/XL,https://phantom-athletics.com/products/mma-sparring-gloves-titan
-PHHG4244,in_stock,79.99,Kopfschutz MEXICO Full Face - Titan,Default Title,https://phantom-athletics.com/products/headguard-full-face-mexico-titan
+PHHG4244,out_of_stock,79.99,Kopfschutz MEXICO Full Face - Titan,Default Title,https://phantom-athletics.com/products/headguard-full-face-mexico-titan
 PHSG4245-SM,out_of_stock,62.99,Schienbeinschutz MEXICO - Titan,S/M,https://phantom-athletics.com/products/shinguards-mexico-titan
 PHSG4245-LXL,out_of_stock,62.99,Schienbeinschutz MEXICO - Titan,L/XL,https://phantom-athletics.com/products/shinguards-mexico-titan
 SJSTORM-W,in_stock,21.99,Safejawz Zahnschutz - Marvel Storm,Default Title,https://phantom-athletics.com/products/safejawz-mouthguard-marvel-storm
@@ -747,7 +747,7 @@ PHSH4120-XXL,in_stock,19.99,T-Shirt WRESTLING CLUB,XXL,https://phantom-athletics
 PHSH4131-S,out_of_stock,32.99,Oversize Heavy T-Shirt KNOCKOUT CLUB - Navy,S,https://phantom-athletics.com/products/oversize-shirt-knockout-club-navy
 PHSH4131-M,in_stock,32.99,Oversize Heavy T-Shirt KNOCKOUT CLUB - Navy,M,https://phantom-athletics.com/products/oversize-shirt-knockout-club-navy
 PHSH4131-L,in_stock,32.99,Oversize Heavy T-Shirt KNOCKOUT CLUB - Navy,L,https://phantom-athletics.com/products/oversize-shirt-knockout-club-navy
-PHSH4131-XL,in_stock,32.99,Oversize Heavy T-Shirt KNOCKOUT CLUB - Navy,XL,https://phantom-athletics.com/products/oversize-shirt-knockout-club-navy
+PHSH4131-XL,out_of_stock,32.99,Oversize Heavy T-Shirt KNOCKOUT CLUB - Navy,XL,https://phantom-athletics.com/products/oversize-shirt-knockout-club-navy
 PHSH4131-XXL,in_stock,32.99,Oversize Heavy T-Shirt KNOCKOUT CLUB - Navy,XXL,https://phantom-athletics.com/products/oversize-shirt-knockout-club-navy
 PHSH4129-S,in_stock,19.99,Oversize Heavy T-Shirt KNOCKOUT CLUB,S,https://phantom-athletics.com/products/oversize-shirt-knockout-club
 PHSH4129-M,in_stock,19.99,Oversize Heavy T-Shirt KNOCKOUT CLUB,M,https://phantom-athletics.com/products/oversize-shirt-knockout-club
@@ -1923,7 +1923,7 @@ PHBG3807-16,in_stock,53.99,Boxhandschuhe MEXICO - Orange/Silber,16 OZ,https://ph
 PHBG3803-10,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3803-12,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3803-14,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
-PHBG3803-16,in_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
+PHBG3803-16,out_of_stock,53.99,Boxhandschuhe MEXICO - Hellblau/Silber,16 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-lightblue-silver
 PHBG3799-10,in_stock,89.99,Boxhandschuhe MEXICO - Grün/Gold,10 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-green-gold
 PHBG3799-12,in_stock,89.99,Boxhandschuhe MEXICO - Grün/Gold,12 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-green-gold
 PHBG3799-14,out_of_stock,89.99,Boxhandschuhe MEXICO - Grün/Gold,14 OZ,https://phantom-athletics.com/products/boxing-gloves-mexico-green-gold
