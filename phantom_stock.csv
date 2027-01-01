@@ -697,7 +697,7 @@ PHSH4128-XXL,in_stock,32.99,Oversize Heavy T-Shirt DON'T TREAD ON ME - Army,XXL,
 PHSHO4158-S,in_stock,59.99,DMC Training Shorts,S,https://phantom-athletics.com/products/dmc-training-shorts
 PHSHO4158-M,in_stock,59.99,DMC Training Shorts,M,https://phantom-athletics.com/products/dmc-training-shorts
 PHSHO4158-L,in_stock,59.99,DMC Training Shorts,L,https://phantom-athletics.com/products/dmc-training-shorts
-PHSHO4158-XL,in_stock,59.99,DMC Training Shorts,XL,https://phantom-athletics.com/products/dmc-training-shorts
+PHSHO4158-XL,out_of_stock,59.99,DMC Training Shorts,XL,https://phantom-athletics.com/products/dmc-training-shorts
 PHSHO4158-XXL,in_stock,59.99,DMC Training Shorts,XXL,https://phantom-athletics.com/products/dmc-training-shorts
 PHSH3499-92,out_of_stock,32.99,Kinder Wrestling T-Shirt - Weiß,92,https://phantom-athletics.com/products/kids-t-shirt-wrestling-white
 PHSH3499-104,in_stock,32.99,Kinder Wrestling T-Shirt - Weiß,104,https://phantom-athletics.com/products/kids-t-shirt-wrestling-white
@@ -1774,7 +1774,7 @@ PHRG3763-M,in_stock,59.99,Rashguard Team Croatia - Blau,M,https://phantom-athlet
 PHRG3763-L,in_stock,59.99,Rashguard Team Croatia - Blau,L,https://phantom-athletics.com/products/rashguard-team-croatia-blue
 PHRG3763-XL,in_stock,59.99,Rashguard Team Croatia - Blau,XL,https://phantom-athletics.com/products/rashguard-team-croatia-blue
 PHRG3763-XXL,in_stock,59.99,Rashguard Team Croatia - Blau,XXL,https://phantom-athletics.com/products/rashguard-team-croatia-blue
-PHSHEVO+3765-S,in_stock,39.99,Trainingsshirt EVO+ Team Croatia - Schwarz,S,https://phantom-athletics.com/products/training-shirt-evo-team-croatia-black
+PHSHEVO+3765-S,out_of_stock,39.99,Trainingsshirt EVO+ Team Croatia - Schwarz,S,https://phantom-athletics.com/products/training-shirt-evo-team-croatia-black
 PHSHEVO+3765-M,in_stock,39.99,Trainingsshirt EVO+ Team Croatia - Schwarz,M,https://phantom-athletics.com/products/training-shirt-evo-team-croatia-black
 PHSHEVO+3765-L,in_stock,39.99,Trainingsshirt EVO+ Team Croatia - Schwarz,L,https://phantom-athletics.com/products/training-shirt-evo-team-croatia-black
 PHSHEVO+3765-XL,in_stock,39.99,Trainingsshirt EVO+ Team Croatia - Schwarz,XL,https://phantom-athletics.com/products/training-shirt-evo-team-croatia-black
@@ -2511,7 +2511,7 @@ NISHOE9132-001-10,in_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Schwarz,44,
 NISHOE9132-001-105,in_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Schwarz,44 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-black
 NISHOE9132-001-11,in_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Schwarz,45,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-black
 NISHOE9132-001-115,in_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Schwarz,45 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-black
-NISHOE9132-001-12,in_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Schwarz,46,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-black
+NISHOE9132-001-12,out_of_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Schwarz,46,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-black
 NISHOE9132-100-7,out_of_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Weiß/Grau,40,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-white
 NISHOE9132-100-75,out_of_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Weiß/Grau,40 1/2,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-white
 NISHOE9132-100-8,out_of_stock,59.99,Ringerschuhe NIKE Speedsweep VIII - Weiß/Grau,41,https://phantom-athletics.com/products/wrestling-shoes-nike-speedsweep-viii-white
@@ -3234,7 +3234,7 @@ ADSHOE6869-85,out_of_stock,79.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,42 2/3
 ADSHOE6869-9,out_of_stock,79.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,43 1/3,https://phantom-athletics.com/products/wrestling-shoes-adidas-havoc-black-gold
 ADSHOE6869-95,out_of_stock,79.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,44,https://phantom-athletics.com/products/wrestling-shoes-adidas-havoc-black-gold
 ADSHOE6869-10,out_of_stock,79.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,44 2/3,https://phantom-athletics.com/products/wrestling-shoes-adidas-havoc-black-gold
-ADSHOE6869-105,in_stock,49.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,45 1/3,https://phantom-athletics.com/products/wrestling-shoes-adidas-havoc-black-gold
+ADSHOE6869-105,out_of_stock,49.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,45 1/3,https://phantom-athletics.com/products/wrestling-shoes-adidas-havoc-black-gold
 ADSHOE6869-11,in_stock,79.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,46,https://phantom-athletics.com/products/wrestling-shoes-adidas-havoc-black-gold
 ADSHOE6869-115,out_of_stock,69.99,Ringerschuhe ADIDAS Havoc - Schwarz/Gold,46 2/3,https://phantom-athletics.com/products/wrestling-shoes-adidas-havoc-black-gold
 PHWR2786,in_stock,12.99,Boxbandagen - Camo (250/400 cm),250cm,https://phantom-athletics.com/products/boxbandagen-camo
@@ -3284,7 +3284,7 @@ ADSHOE5062-95,out_of_stock,129.99,Boxschuhe ADIDAS Box Hog 4 - Weiß,44,https://
 ADSHOE5062-10,out_of_stock,129.99,Boxschuhe ADIDAS Box Hog 4 - Weiß,44 2/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-white
 ADSHOE5062-105,out_of_stock,129.99,Boxschuhe ADIDAS Box Hog 4 - Weiß,45 1/3,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-white
 ADSHOE5062-11,out_of_stock,129.99,Boxschuhe ADIDAS Box Hog 4 - Weiß,46,https://phantom-athletics.com/products/boxing-shoes-adidas-box-hog-4-white
-PHSHO3294-S,in_stock,24.99,Fightshorts FUSION-R Tsunami - Lila,S,https://phantom-athletics.com/products/fightshorts-fusion-tsunami-purple
+PHSHO3294-S,out_of_stock,24.99,Fightshorts FUSION-R Tsunami - Lila,S,https://phantom-athletics.com/products/fightshorts-fusion-tsunami-purple
 PHSHO3294-M,in_stock,24.99,Fightshorts FUSION-R Tsunami - Lila,M,https://phantom-athletics.com/products/fightshorts-fusion-tsunami-purple
 PHSHO3294-L,in_stock,24.99,Fightshorts FUSION-R Tsunami - Lila,L,https://phantom-athletics.com/products/fightshorts-fusion-tsunami-purple
 PHSHO3294-XL,in_stock,49.99,Fightshorts FUSION-R Tsunami - Lila,XL,https://phantom-athletics.com/products/fightshorts-fusion-tsunami-purple
@@ -4580,7 +4580,7 @@ PHSHOCOMP2863-L,in_stock,59.99,Tights Camo Tiger,L,https://phantom-athletics.com
 PHSHOCOMP2863-XL,out_of_stock,59.99,Tights Camo Tiger,XL,https://phantom-athletics.com/products/tights-tiger-camo
 PHSHOCOMP2863-XXL,in_stock,59.99,Tights Camo Tiger,XXL,https://phantom-athletics.com/products/tights-tiger-camo
 PHBAG2748,out_of_stock,29.99,Rucksack APEX БОРЗ,Default Title,https://phantom-athletics.com/products/backpack-apex-1
-PHWR2775,in_stock,9.99,Boxbandagen - Punchy (250/400 cm),250cm,https://phantom-athletics.com/products/handwraps-punchy
+PHWR2775,in_stock,4.99,Boxbandagen - Punchy (250/400 cm),250cm,https://phantom-athletics.com/products/handwraps-punchy
 PHWR2776,in_stock,4.99,Boxbandagen - Punchy (250/400 cm),400cm,https://phantom-athletics.com/products/handwraps-punchy
 PHSHO2869-S,in_stock,49.99,Muay Thai Shorts Camo Tiger,S,https://phantom-athletics.com/products/muay-thai-shorts-tiger-camo
 PHSHO2869-M,in_stock,49.99,Muay Thai Shorts Camo Tiger,M,https://phantom-athletics.com/products/muay-thai-shorts-tiger-camo
